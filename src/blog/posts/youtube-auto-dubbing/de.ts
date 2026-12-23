@@ -82,6 +82,7 @@ export const de: PostCopy = {
       id: 'startseite',
       h2: 'Wie entferne ich synchronisierte Videos von der YouTube-Startseite?',
       body: [
+        'Auf YouTube zeigt <strong>English Subtitles</strong> die Untertitel auf Englisch und in deiner Sprache: Klick auf ein Wort, hör es im Video und speichere es mit dem Satz. ',
         'Mit den YouTube-Einstellungen geht das nicht. Hier kommt <strong>English Subtitles</strong> ins Spiel, eine Erweiterung für Chrome und Firefox, mit der du Englisch mit dem Internet lernst, das du ohnehin nutzt.',
         'Bei eingeschalteter Immersion entfernt English Subtitles Videos mit dem Hinweis auf automatische Synchronisation aus der Liste: auf der Startseite, in den Vorschlägen neben dem Video, in der Suche und in der Shorts-Leiste. Übrig bleiben Videos mit ihrer Originalstimme.',
       ],

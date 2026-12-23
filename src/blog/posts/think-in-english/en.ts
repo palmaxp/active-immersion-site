@@ -53,6 +53,7 @@ export const en: PostCopy = {
       id: 'in-the-browser',
       h2: 'How can your browser help you think in English?',
       body: [
+        'On YouTube, <strong>English Subtitles</strong> shows the subtitle in English and in your language: click a word, hear it in the video and save it with its sentence. ',
         'Much of your contact with any language today happens on a screen. <strong>English Subtitles</strong> is an extension for Chrome and Firefox that turns that to English’s advantage: your native language on the page is blurred, translated into English or removed, depending on the level you choose.',
         'Double-click an English word to see its translation and save it with the sentence it came from. In reviews, the extension asks you to think of the meaning before you see the answer, which is exactly the practice of going straight to meaning.',
       ],

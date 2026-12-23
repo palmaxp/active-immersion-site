@@ -82,6 +82,7 @@ export const fr: PostCopy = {
       id: 'page-accueil',
       h2: 'Comment retirer les vidéos doublées de la page d’accueil de YouTube ?',
       body: [
+        'Sur YouTube, <strong>English Subtitles</strong> affiche les sous-titres en anglais et dans votre langue : cliquez sur un mot, écoutez-le dans la vidéo et gardez-le avec sa phrase. ',
         'Les réglages de YouTube ne le permettent pas. C’est là qu’intervient <strong>English Subtitles</strong>, une extension pour Chrome et Firefox conçue pour apprendre l’anglais avec l’internet que vous utilisez déjà.',
         'Quand l’immersion est activée, English Subtitles retire de la liste les vidéos portant la mention de doublage automatique : sur la page d’accueil, dans <b class="ui">À suivre</b>, dans la recherche et dans la rangée des Shorts. Il reste les vidéos avec leur voix originale.',
       ],

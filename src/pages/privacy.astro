@@ -14,7 +14,7 @@ const jsonLd = {
       '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: 'en', dateModified: '2026-09-27',
       isPartOf: { '@id': `${SITE}#website` }, about: { '@id': `${SITE}#app` },
       author: { '@type': 'Person', '@id': `${SITE}#author`, name: AUTHOR.name, url: AUTHOR.github },
-      publisher: { '@type': 'Organization', '@id': `${SITE}#org`, name: 'English Subtitles', url: SITE, logo: `${SITE}icon-128.png` },
+      publisher: { '@type': 'Organization', '@id': `${SITE}#org`, name: 'English Subtitles', url: SITE, logo: `${SITE}logo-128.png` },
     },
     {
       '@type': 'BreadcrumbList',
@@ -46,7 +46,7 @@ const jsonLd = {
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" type="image/png" href={`${base}icon-32.png`} />
+    <link rel="icon" type="image/png" href={`${base}logo-32.png`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -54,7 +54,7 @@ const jsonLd = {
   <body>
     <header class="bar scrolled">
       <a class="brand" href={base} aria-label="English Subtitles">
-        <img src={`${base}icon-128.png`} width="28" height="28" alt="" />
+        <img src={`${base}logo-128.png`} width="28" height="28" alt="" />
         <span>English Subtitles</span>
       </a>
       <nav class="bar-actions">
@@ -90,7 +90,7 @@ const jsonLd = {
 
     <footer class="foot">
       <div class="wrap foot-grid">
-        <a class="brand" href={base}><img src={`${base}icon-128.png`} width="24" height="24" alt="" /><span>English Subtitles</span></a>
+        <a class="brand" href={base}><img src={`${base}logo-128.png`} width="24" height="24" alt="" /><span>English Subtitles</span></a>
         <nav>
           <a href={base}>Home</a>
           <a href={`mailto:${CONTACT}`}>Contact</a>

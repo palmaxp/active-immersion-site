@@ -82,6 +82,7 @@ export const pl: PostCopy = {
       id: 'strona-glowna',
       h2: 'Jak usunąć filmy z dubbingiem ze strony głównej YouTube?',
       body: [
+        'Na YouTube <strong>English Subtitles</strong> pokazuje napisy po angielsku i w twoim języku: kliknij słowo, posłuchaj go w filmie i zapisz razem ze zdaniem. ',
         'Ustawienia YouTube tego nie umożliwiają. Tu pojawia się <strong>English Subtitles</strong>, rozszerzenie do Chrome i Firefoksa stworzone do nauki angielskiego z internetem, z którego już korzystasz.',
         'Przy włączonej immersji English Subtitles usuwa z listy filmy oznaczone jako automatycznie dubbingowane: na stronie głównej, w propozycjach obok filmu, w wyszukiwarce i na półce Shorts. Zostają filmy z oryginalnym głosem.',
       ],

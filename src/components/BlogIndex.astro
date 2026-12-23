@@ -2,7 +2,7 @@
 /* The list of posts in one language. */
 import BlogShell from './BlogShell.astro';
 import { svg } from './icons';
-import { AUTHOR, SITE } from '../i18n/copy';
+import { AUTHOR, SITE, STORE } from '../i18n/copy';
 import { HTML_LANG, UI, landingPrefix, type BlogLang } from '../blog/i18n';
 import { POSTS, blogAlternates, blogPath, postPath } from '../blog/posts';
 
@@ -29,7 +29,7 @@ const jsonLd = {
       blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.t[lang]!.title, url: `${SITE}${postPath(lang, p.t[lang]!)}`, datePublished: p.published, author: { '@id': `${SITE}#author` } })),
     },
     { '@type': 'Person', '@id': `${SITE}#author`, name: AUTHOR.name, url: AUTHOR.github },
-    { '@type': 'Organization', '@id': `${SITE}#org`, name: 'English Subtitles', url: SITE, logo: `${SITE}icon-128.png` },
+    { '@type': 'Organization', '@id': `${SITE}#org`, name: 'English Subtitles', url: SITE, logo: `${SITE}logo-128.png` },
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
@@ -60,6 +60,12 @@ const jsonLd = {
         );
       })}
     </ol>
+    <aside class="box" aria-label={ui.cta.title}>
+      <h2>{ui.cta.title}</h2>
+      <p>{ui.cta.p}</p>
+      <a class="btn" href={STORE.chrome}>{ui.cta.button}</a>
+      <p class="ff">{ui.cta.firefoxQ} <a href={STORE.firefox}>{ui.cta.firefox}</a></p>
+    </aside>
   </main>
 </BlogShell>
 
@@ -76,5 +82,9 @@ const jsonLd = {
   .go { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-weight: 600; font-size: 15px; color: var(--ins); }
   .list a:hover h2 { text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: 5px; }
   .list a:hover .go .i { transform: translateX(3px); }
+  .box { margin-top: 44px; padding: 26px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
+  .box h2 { margin: 0; }
+  .box p { margin: 10px 0 16px; }
+  .box .ff { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
   .go .i { transition: transform 0.2s var(--ease); }
 </style>

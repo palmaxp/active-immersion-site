@@ -1,6 +1,9 @@
 import { BLOG_LANGS, HTML_LANG, prefix, type BlogLang } from './i18n';
 import type { Post, PostCopy } from './types';
 import { SITE } from '../i18n/copy';
+import { pt as capPt } from './posts/youtube-captions/pt';
+import { en as capEn } from './posts/youtube-captions/en';
+import { es as capEs } from './posts/youtube-captions/es';
 import { pt as dubPt } from './posts/youtube-auto-dubbing/pt';
 import { en as dubEn } from './posts/youtube-auto-dubbing/en';
 import { es as dubEs } from './posts/youtube-auto-dubbing/es';
@@ -24,30 +27,37 @@ import { en as aloneEn } from './posts/learn-alone/en';
  */
 export const POSTS: Post[] = [
   {
+    id: 'youtube-captions',
+    published: '2026-12-23',
+    modified: '2026-12-23',
+    about: 'Turning on English subtitles on YouTube',
+    t: { pt: capPt, en: capEn, es: capEs },
+  },
+  {
     id: 'youtube-auto-dubbing',
     published: '2026-09-27',
-    modified: '2026-09-27',
+    modified: '2026-12-23',
     about: 'YouTube automatic dubbing',
     t: { pt: dubPt, en: dubEn, es: dubEs, fr: dubFr, de: dubDe, it: dubIt, pl: dubPl },
   },
   {
     id: 'think-in-english',
     published: '2026-09-28',
-    modified: '2026-09-28',
+    modified: '2026-12-23',
     about: 'Thinking in a second language (inner speech)',
     t: { pt: thinkPt, es: thinkEs, en: thinkEn },
   },
   {
     id: 'extensions',
     published: '2026-09-28',
-    modified: '2026-09-28',
+    modified: '2026-12-23',
     about: 'Browser extensions for learning English',
     t: { pt: extPt, es: extEs, en: extEn },
   },
   {
     id: 'learn-alone',
     published: '2026-09-28',
-    modified: '2026-09-28',
+    modified: '2026-12-23',
     about: 'Self-study of English as a second language',
     t: { pt: alonePt, es: aloneEs, en: aloneEn },
   },

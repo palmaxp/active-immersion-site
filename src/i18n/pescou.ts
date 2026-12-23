@@ -20,7 +20,7 @@ const demo = (never: string, giveUp: string, dreams: string) => ({ never, give: 
 
 export const COPY: Record<Lang, Copy> = {
   pt: {
-    title: 'Legendas em inglês no YouTube: aprenda palavras',
+    title: 'English Subtitles: legendas em inglês no YouTube',
     description: 'Extensão para Chrome e Firefox: legendas em inglês e português no YouTube. Clique numa palavra para ouvir no vídeo, salvar e revisar.',
     h1a: 'Seus vídeos do YouTube.', h1b: 'Agora ensinando inglês.',
     lead: 'O English Subtitles coloca inglês e português na legenda do YouTube. Não entendeu uma palavra? Clique, ouça e guarde.',
@@ -56,7 +56,7 @@ export const COPY: Record<Lang, Copy> = {
     endTitle: 'Your next video can be your lesson', blog: 'Blog', privacy: 'Privacy and contact',
   },
   es: {
-    title: 'Subtítulos en inglés en YouTube: aprende palabras',
+    title: 'English Subtitles: subtítulos en inglés en YouTube',
     description: 'Extensión para Chrome y Firefox: subtítulos en inglés y español en YouTube. Haz clic en una palabra para oírla, guardarla y repasarla.',
     h1a: 'Tus videos de YouTube.', h1b: 'Ahora enseñándote inglés.',
     lead: 'English Subtitles pone inglés y español en los subtítulos de YouTube. ¿No entendiste una palabra? Haz clic, óyela y guárdala.',
@@ -74,7 +74,7 @@ export const COPY: Record<Lang, Copy> = {
     endTitle: 'Tu próximo video puede ser tu clase', blog: 'Blog', privacy: 'Privacidad y contacto',
   },
   ru: {
-    title: 'Английские субтитры YouTube: учите слова',
+    title: 'English Subtitles: субтитры на английском в YouTube',
     description: 'Расширение для Chrome и Firefox: двойные субтитры на YouTube. Нажмите на слово, чтобы услышать, сохранить и повторить.',
     h1a: 'Ваши видео на YouTube.', h1b: 'Теперь учат вас английскому.',
     lead: 'English Subtitles добавляет русский под английские субтитры YouTube. Не поняли слово? Нажмите, послушайте и сохраните.',

@@ -53,6 +53,7 @@ export const es: PostCopy = {
       id: 'en-el-navegador',
       h2: '¿Cómo puede el navegador ayudarte a pensar en inglés?',
       body: [
+        'En YouTube, <strong>English Subtitles</strong> muestra el subtítulo en inglés y en tu idioma: haces clic en una palabra, la oyes en el propio video y la guardas con la frase. ',
         'Buena parte de tu contacto con cualquier idioma hoy pasa por la pantalla. <strong>English Subtitles</strong> es una extensión para Chrome y Firefox que usa eso a favor del inglés: el español de la página se difumina, se traduce al inglés o desaparece, según el nivel que elijas.',
         'Al hacer doble clic en una palabra en inglés, ves la traducción y guardas la palabra con la frase donde apareció. En el repaso, la extensión te pide pensar el significado antes de ver la respuesta, que es justo el entrenamiento de ir directo al sentido.',
       ],

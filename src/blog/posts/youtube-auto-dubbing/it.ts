@@ -82,6 +82,7 @@ export const it: PostCopy = {
       id: 'home',
       h2: 'Come tolgo i video doppiati dalla home di YouTube?',
       body: [
+        'Su YouTube, <strong>English Subtitles</strong> mostra i sottotitoli in inglese e nella tua lingua: clicchi su una parola, la ascolti nel video e la salvi con la frase. ',
         'Con le impostazioni di YouTube non si può. Qui entra in gioco <strong>English Subtitles</strong>, un’estensione per Chrome e Firefox pensata per imparare l’inglese con l’internet che usi già.',
         'Con l’immersione attiva, English Subtitles toglie dall’elenco i video con la dicitura di doppiaggio automatico: nella home, nei suggerimenti accanto al video, nella ricerca e nella fila degli Shorts. Restano i video con la loro voce originale.',
       ],

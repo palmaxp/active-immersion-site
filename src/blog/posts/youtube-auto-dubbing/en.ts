@@ -82,6 +82,7 @@ export const en: PostCopy = {
       id: 'home-page',
       h2: 'How do I remove dubbed videos from the YouTube home page?',
       body: [
+        'On YouTube, <strong>English Subtitles</strong> shows the subtitle in English and in your language: click a word, hear it in the video and save it with its sentence. ',
         'YouTube’s settings cannot do it. This is where <strong>English Subtitles</strong> comes in: an extension for Chrome and Firefox made for learning English from the internet you already use.',
         'With immersion on, English Subtitles removes videos with the auto-dubbed label from the list: on the home page, in <b class="ui">Up next</b>, in search and on the Shorts shelf. What remains are videos with their original voice.',
       ],

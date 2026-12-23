@@ -82,6 +82,7 @@ export const pt: PostCopy = {
       id: 'pagina-inicial',
       h2: 'Como tirar os vídeos dublados da página inicial do YouTube?',
       body: [
+        'No YouTube, o <strong>English Subtitles</strong> mostra a legenda em inglês e na sua língua: você clica numa palavra, ouve no próprio vídeo e salva com a frase. ',
         'Pelas configurações do YouTube, não dá. É aqui que entra o <strong>English Subtitles</strong>, uma extensão para Chrome e Firefox feita para aprender inglês com a internet que você já usa.',
         'Com a imersão ligada, o English Subtitles tira da lista os vídeos com o selo de dublagem automática: na página inicial, no <b class="ui">A seguir</b>, na busca e na prateleira de Shorts. Sobram os vídeos com a voz original.',
       ],

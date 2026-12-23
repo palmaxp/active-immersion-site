@@ -1,23 +1,23 @@
 /* Shared by every page of the site: tokens, base, buttons, top bar, footer. See DESIGN.md. */
 :root {
-  --paper: #ffffff;
-  --gutter: #f6f8fa;
-  --line: #d1d9e0;
-  --line-soft: #e6ebf0;
-  --ink: #1f2328;
-  --muted: #59636e;
-  --del: #b91c28;
-  --del-bg: #ffebe9;
-  --del-hi: #ffcecb;
-  --ins: #116329;
-  --ins-bg: #dafbe1;
-  --ins-hi: #aceebb;
-  --go: #1f883d;
-  --go-hover: #1a7f37;
-  --amber: #f59e0b;
-  --amber-ink: #8a5a00;
-  --amber-bg: #fff8e1;
-  --sans: 'Spline Sans', ui-sans-serif, system-ui, sans-serif;
+  --paper: #fff8f6;
+  --gutter: #fbeeeb;
+  --line: #efdcd8;
+  --line-soft: #f4e1dd;
+  --ink: #171b2e;
+  --muted: #5a5f73;
+  --del: #5a5f73;
+  --del-bg: #f1f1f4;
+  --del-hi: #e2e3e9;
+  --ins: #b42318;
+  --ins-bg: #ffe4e1;
+  --ins-hi: #ffc9c4;
+  --go: #d92b2b;
+  --go-hover: #bf2020;
+  --amber: #d92b2b;
+  --amber-ink: #b42318;
+  --amber-bg: #fff1ef;
+  --sans: Nunito, ui-sans-serif, system-ui, sans-serif;
   --mono: 'Spline Sans Mono', ui-monospace, 'SF Mono', Menlo, monospace;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   color-scheme: light;
@@ -45,9 +45,9 @@ p { margin: 0; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 12px; border-radius: 6px; z-index: 100; }
 .skip:focus { left: 8px; }
 
-/* Buttons: the approve button is the only filled green on the page */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--go); color: #fff; border: 1px solid rgba(31, 35, 40, 0.15); border-radius: 10px; font: 600 15px/1 var(--sans); padding: 11px 16px; text-decoration: none; cursor: pointer; box-shadow: 0 1px 0 rgba(31, 35, 40, 0.1), 0 6px 16px -8px rgba(26, 127, 55, 0.6); transition: background 0.2s, transform 0.2s var(--ease), box-shadow 0.2s; }
-.btn:hover { background: var(--go-hover); transform: translateY(-1px); box-shadow: 0 1px 0 rgba(31, 35, 40, 0.1), 0 10px 22px -10px rgba(26, 127, 55, 0.7); }
+/* Buttons: the install button is the filled red on the page */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--go); color: #fff; border: 1px solid rgba(31, 35, 40, 0.15); border-radius: 10px; font: 600 15px/1 var(--sans); padding: 11px 16px; text-decoration: none; cursor: pointer; box-shadow: 0 1px 0 rgba(31, 35, 40, 0.1), 0 6px 16px -8px rgba(217, 43, 43, 0.6); transition: background 0.2s, transform 0.2s var(--ease), box-shadow 0.2s; }
+.btn:hover { background: var(--go-hover); transform: translateY(-1px); box-shadow: 0 1px 0 rgba(31, 35, 40, 0.1), 0 10px 22px -10px rgba(217, 43, 43, 0.7); }
 .btn:active { transform: translateY(0); }
 .btn:disabled { background: var(--ins-bg); color: var(--ins); box-shadow: none; cursor: default; transform: none; }
 .btn small { font: 500 13px/1 var(--sans); opacity: 0.85; padding-left: 10px; border-left: 1px solid rgba(255, 255, 255, 0.35); }
@@ -58,9 +58,9 @@ p { margin: 0; }
 .ghost:hover { background: var(--gutter); }
 
 /* Top bar */
-.bar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px max(20px, calc((100% - 1180px) / 2)); background: rgba(255, 255, 255, 0.92); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color 0.3s; }
+.bar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px max(20px, calc((100% - 1180px) / 2)); background: rgba(255, 248, 246, 0.94); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color 0.3s; }
 .bar.scrolled { border-bottom-color: var(--line-soft); }
-.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; letter-spacing: -0.02em; text-decoration: none; }
 .brand img { border-radius: 7px; }
 .bar-actions { display: flex; align-items: center; gap: 14px; }
 .switch { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--muted); text-decoration: none; }

@@ -82,6 +82,7 @@ export const es: PostCopy = {
       id: 'pagina-principal',
       h2: '¿Cómo quito los videos doblados de la página principal de YouTube?',
       body: [
+        'En YouTube, <strong>English Subtitles</strong> muestra el subtítulo en inglés y en tu idioma: haces clic en una palabra, la oyes en el propio video y la guardas con la frase. ',
         'Con los ajustes de YouTube, no se puede. Aquí entra <strong>English Subtitles</strong>, una extensión para Chrome y Firefox hecha para aprender inglés con el internet que ya usas.',
         'Con la inmersión activada, English Subtitles quita de la lista los videos con la etiqueta de doblaje automático: en la página principal, en <b class="ui">A continuación</b>, en la búsqueda y en la fila de Shorts. Quedan los videos con su voz original.',
       ],

@@ -37,10 +37,9 @@ type Ui = {
   read: string;
   privacy: string;
   contact: string;
+  quick: { text: string; link: string };
   cta: { title: string; p: string; button: string; small: string; firefoxQ: string; firefox: string; checks: string[] };
 };
-
-const price = { pt: 'R$ 19,90 por mês', other: 'US$ 4.99' };
 
 export const UI: Record<BlogLang, Ui> = {
   pt: {
@@ -65,14 +64,15 @@ export const UI: Record<BlogLang, Ui> = {
     read: 'Ler artigo',
     privacy: 'Privacidade',
     contact: 'Contato',
+    quick: { text: 'Veja as duas legendas no YouTube e salve palavras com um clique.', link: 'Conhecer a extensão' },
     cta: {
       title: 'Experimente o English Subtitles',
-      p: 'Chrome, Edge, Brave, Firefox. A versão nova é grátis no lançamento e está a caminho das lojas.',
+      p: 'Legendas em inglês e no seu idioma no YouTube. Clique numa palavra para salvar.',
       button: 'Adicionar ao Chrome',
       small: 'A caminho das lojas',
       firefoxQ: 'Usa Firefox?',
       firefox: 'Adicionar ao Firefox',
-      checks: ['Sem cartão para começar', 'Cancele quando quiser'],
+      checks: ['Sem cartão no lançamento', 'Sem conta para começar'],
     },
   },
   en: {
@@ -97,14 +97,15 @@ export const UI: Record<BlogLang, Ui> = {
     read: 'Read article',
     privacy: 'Privacy',
     contact: 'Contact',
+    quick: { text: 'See both subtitles on YouTube and save words with one click.', link: 'See the extension' },
     cta: {
       title: 'Try English Subtitles',
-      p: 'Chrome, Edge, Brave, Firefox. The new version is free at launch and is on its way to the stores.',
+      p: 'Subtitles in English and in your language on YouTube. Click a word to save it.',
       button: 'Add to Chrome',
       small: 'On its way to the stores',
       firefoxQ: 'On Firefox?',
       firefox: 'Add to Firefox',
-      checks: ['No card to start', 'Cancel anytime'],
+      checks: ['No card at launch', 'No account to start'],
     },
   },
   es: {
@@ -129,14 +130,15 @@ export const UI: Record<BlogLang, Ui> = {
     read: 'Leer artículo',
     privacy: 'Privacidad',
     contact: 'Contacto',
+    quick: { text: 'Mira los dos subtítulos en YouTube y guarda palabras con un clic.', link: 'Ver la extensión' },
     cta: {
       title: 'Prueba English Subtitles',
-      p: 'Chrome, Edge, Brave, Firefox. La versión nueva es gratis en el lanzamiento y va camino a las tiendas.',
+      p: 'Subtítulos en inglés y en tu idioma en YouTube. Haz clic en una palabra para guardarla.',
       button: 'Añadir a Chrome',
       small: 'Camino a las tiendas',
       firefoxQ: '¿Usas Firefox?',
       firefox: 'Añadir a Firefox',
-      checks: ['Sin tarjeta para empezar', 'Cancela cuando quieras'],
+      checks: ['Sin tarjeta en el lanzamiento', 'Sin cuenta para empezar'],
     },
   },
   fr: {
@@ -161,14 +163,15 @@ export const UI: Record<BlogLang, Ui> = {
     read: 'Lire l’article',
     privacy: 'Confidentialité',
     contact: 'Contact',
+    quick: { text: 'Voyez les deux sous-titres sur YouTube et gardez des mots en un clic.', link: 'Voir l’extension' },
     cta: {
       title: 'Essayez English Subtitles',
-      p: 'Chrome, Edge, Brave, Firefox. La nouvelle version est gratuite au lancement et arrive bientôt dans les boutiques.',
+      p: 'Sous-titres en anglais et dans votre langue sur YouTube. Cliquez sur un mot pour le garder.',
       button: 'Ajouter à Chrome',
       small: 'Bientôt disponible',
       firefoxQ: 'Sur Firefox ?',
       firefox: 'Ajouter à Firefox',
-      checks: ['Sans carte pour commencer', 'Résiliable à tout moment'],
+      checks: ['Sans carte au lancement', 'Sans compte pour commencer'],
     },
   },
   de: {
@@ -193,14 +196,15 @@ export const UI: Record<BlogLang, Ui> = {
     read: 'Artikel lesen',
     privacy: 'Datenschutz',
     contact: 'Kontakt',
+    quick: { text: 'Sieh beide Untertitel auf YouTube und speichere Wörter mit einem Klick.', link: 'Zur Erweiterung' },
     cta: {
       title: 'English Subtitles ausprobieren',
-      p: 'Chrome, Edge, Brave, Firefox. Die neue Version ist zum Start kostenlos und kommt bald in die Stores.',
+      p: 'Untertitel auf Englisch und in deiner Sprache auf YouTube. Klick auf ein Wort, um es zu speichern.',
       button: 'Zu Chrome hinzufügen',
       small: 'Bald verfügbar',
       firefoxQ: 'Du nutzt Firefox?',
       firefox: 'Zu Firefox hinzufügen',
-      checks: ['Keine Karte zum Start', 'Jederzeit kündbar'],
+      checks: ['Zum Start ohne Karte', 'Ohne Konto loslegen'],
     },
   },
   it: {
@@ -225,14 +229,15 @@ export const UI: Record<BlogLang, Ui> = {
     read: 'Leggi l’articolo',
     privacy: 'Privacy',
     contact: 'Contatti',
+    quick: { text: 'Vedi i due sottotitoli su YouTube e salva le parole con un clic.', link: 'Scopri l’estensione' },
     cta: {
       title: 'Prova English Subtitles',
-      p: 'Chrome, Edge, Brave, Firefox. La nuova versione è gratis al lancio e sta arrivando negli store.',
+      p: 'Sottotitoli in inglese e nella tua lingua su YouTube. Clicca su una parola per salvarla.',
       button: 'Aggiungi a Chrome',
       small: 'In arrivo negli store',
       firefoxQ: 'Usi Firefox?',
       firefox: 'Aggiungi a Firefox',
-      checks: ['Nessuna carta per iniziare', 'Disdici quando vuoi'],
+      checks: ['Nessuna carta al lancio', 'Nessun account per iniziare'],
     },
   },
   pl: {
@@ -257,14 +262,15 @@ export const UI: Record<BlogLang, Ui> = {
     read: 'Czytaj artykuł',
     privacy: 'Prywatność',
     contact: 'Kontakt',
+    quick: { text: 'Zobacz oba napisy na YouTube i zapisuj słowa jednym kliknięciem.', link: 'Zobacz rozszerzenie' },
     cta: {
       title: 'Wypróbuj English Subtitles',
-      p: 'Chrome, Edge, Brave, Firefox. Nowa wersja jest darmowa na start i wkrótce trafi do sklepów.',
+      p: 'Napisy po angielsku i w twoim języku na YouTube. Kliknij słowo, aby je zapisać.',
       button: 'Dodaj do Chrome',
       small: 'Wkrótce w sklepach',
       firefoxQ: 'Używasz Firefoksa?',
       firefox: 'Dodaj do Firefoksa',
-      checks: ['Bez karty na start', 'Anulujesz, kiedy chcesz'],
+      checks: ['Bez karty na start', 'Bez konta na początek'],
     },
   },
 };

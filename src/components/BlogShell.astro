@@ -39,17 +39,17 @@ const og = `${SITE}og-${lang === 'pt' ? 'pt' : 'en'}.png`;
     <meta property="og:image" content={og} />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-    <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" type="image/png" href={`${base}icon-32.png`} />
-    <link rel="apple-touch-icon" href={`${base}icon-128.png`} />
+    <meta name="theme-color" content="#fff8f6" />
+    <link rel="icon" type="image/png" href={`${base}logo-32.png`} />
+    <link rel="apple-touch-icon" href={`${base}logo-128.png`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   </head>
   <body>
     <header class="bar scrolled">
       <a class="brand" href={`${base}${landingPrefix(lang)}`} aria-label={`English Subtitles · ${ui.home}`}>
-        <img src={`${base}icon-128.png`} width="28" height="28" alt="" />
+        <img src={`${base}logo-128.png`} width="28" height="28" alt="" />
         <span>English Subtitles</span>
       </a>
       <nav class="bar-actions">
@@ -62,7 +62,7 @@ const og = `${SITE}og-${lang === 'pt' ? 'pt' : 'en'}.png`;
 
     <footer class="foot">
       <div class="wrap foot-grid">
-        <a class="brand" href={`${base}${landingPrefix(lang)}`}><img src={`${base}icon-128.png`} width="24" height="24" alt="" /><span>English Subtitles</span></a>
+        <a class="brand" href={`${base}${landingPrefix(lang)}`}><img src={`${base}logo-128.png`} width="24" height="24" alt="" /><span>English Subtitles</span></a>
         <nav>
           <a href={`${base}${prefix(lang)}blog/`}>{ui.blog}</a>
           <a href={`${base}privacy/`}>{ui.privacy}</a>
