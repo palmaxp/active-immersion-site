@@ -4,16 +4,20 @@ import { BLOG_LANGS } from '../blog/i18n';
 import { POSTS, blogAlternates, blogLangs, blogPath, postAlternates, postPath } from '../blog/posts';
 
 // Every page with its language alternates, so Google indexes each language version separately.
-const LASTMOD = '2026-09-27';
+const LASTMOD = '2026-12-23';
 type Entry = { loc: string; lastmod: string; alternates?: { hreflang: string; href: string }[] };
 const landing = [
   { hreflang: 'pt-BR', href: SITE },
   { hreflang: 'en', href: `${SITE}en/` },
-  { hreflang: 'x-default', href: SITE },
+  { hreflang: 'es', href: `${SITE}es/` },
+  { hreflang: 'ru', href: `${SITE}ru/` },
+  { hreflang: 'x-default', href: `${SITE}en/` },
 ];
 const pages: Entry[] = [
   { loc: SITE, lastmod: LASTMOD, alternates: landing },
   { loc: `${SITE}en/`, lastmod: LASTMOD, alternates: landing },
+  { loc: `${SITE}es/`, lastmod: LASTMOD, alternates: landing },
+  { loc: `${SITE}ru/`, lastmod: LASTMOD, alternates: landing },
   { loc: `${SITE}privacy/`, lastmod: LASTMOD },
   ...blogLangs().map((l) => ({ loc: `${SITE}${blogPath(l)}`, lastmod: LASTMOD, alternates: blogAlternates() })),
   ...POSTS.flatMap((post) =>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /active-immersion-site/captcha/
+
+Sitemap: https://palmaxp.github.io/active-immersion-site/sitemap.xml
