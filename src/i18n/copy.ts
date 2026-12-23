@@ -7,7 +7,7 @@ export type Lang = 'pt' | 'en';
 
 export const STORE = {
   chrome: 'https://chromewebstore.google.com/detail/active-immersion-learn-en/edgnngnpnkdgcblhegfmedigdnfahegf?utm_source=site',
-  firefox: 'https://addons.mozilla.org/firefox/addon/active-immersion/?utm_source=site',
+  firefox: 'https://addons.mozilla.org/firefox/addon/english-subtitles-for-youtube/?utm_source=site',
 };
 
 export const CONTACT = 'palmaxp.jp@gmail.com';
