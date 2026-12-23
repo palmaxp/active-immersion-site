@@ -1,8 +1,8 @@
-# Pescou
+# English Subtitles for YouTube: Learn Words
 
-> Pescou is a browser extension for Chrome, Edge, Brave and Firefox (140+) for learning English with YouTube videos: dual subtitles, clickable words, hearing the word in the video, and spaced-repetition review (FSRS). It was formerly called Active Immersion.
+> English Subtitles for YouTube is a browser extension for Chrome, Edge, Brave and Firefox (140+) for learning English with YouTube videos: dual subtitles, clickable words, hearing the word in the video, and spaced-repetition review (FSRS). It was formerly called English Subtitles.
 
-Status (December 2026): the new version described here is on its way to the Chrome Web Store and Firefox Add-ons. The version installable today is still listed as Active Immersion, requires an account and is paid after a 7-day free trial. The new version is free during its launch phase and needs no account for YouTube subtitles, saving words or reviewing. Desktop only.
+Status (December 2026): the new version described here is on its way to the Chrome Web Store and Firefox Add-ons. The version installable today is still listed as English Subtitles, requires an account and is paid after a 7-day free trial. The new version is free during its launch phase and needs no account for YouTube subtitles, saving words or reviewing. Desktop only.
 
 ## Pages
 

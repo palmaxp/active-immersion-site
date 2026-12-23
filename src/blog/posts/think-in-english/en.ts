@@ -53,7 +53,7 @@ export const en: PostCopy = {
       id: 'in-the-browser',
       h2: 'How can your browser help you think in English?',
       body: [
-        'Much of your contact with any language today happens on a screen. <strong>Active Immersion</strong> is an extension for Chrome and Firefox that turns that to English’s advantage: your native language on the page is blurred, translated into English or removed, depending on the level you choose.',
+        'Much of your contact with any language today happens on a screen. <strong>English Subtitles</strong> is an extension for Chrome and Firefox that turns that to English’s advantage: your native language on the page is blurred, translated into English or removed, depending on the level you choose.',
         'Double-click an English word to see its translation and save it with the sentence it came from. In reviews, the extension asks you to think of the meaning before you see the answer, which is exactly the practice of going straight to meaning.',
       ],
       figure: 'lookup',

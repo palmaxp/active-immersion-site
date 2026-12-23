@@ -82,13 +82,13 @@ export const fr: PostCopy = {
       id: 'page-accueil',
       h2: 'Comment retirer les vidéos doublées de la page d’accueil de YouTube ?',
       body: [
-        'Les réglages de YouTube ne le permettent pas. C’est là qu’intervient <strong>Active Immersion</strong>, une extension pour Chrome et Firefox conçue pour apprendre l’anglais avec l’internet que vous utilisez déjà.',
-        'Quand l’immersion est activée, Active Immersion retire de la liste les vidéos portant la mention de doublage automatique : sur la page d’accueil, dans <b class="ui">À suivre</b>, dans la recherche et dans la rangée des Shorts. Il reste les vidéos avec leur voix originale.',
+        'Les réglages de YouTube ne le permettent pas. C’est là qu’intervient <strong>English Subtitles</strong>, une extension pour Chrome et Firefox conçue pour apprendre l’anglais avec l’internet que vous utilisez déjà.',
+        'Quand l’immersion est activée, English Subtitles retire de la liste les vidéos portant la mention de doublage automatique : sur la page d’accueil, dans <b class="ui">À suivre</b>, dans la recherche et dans la rangée des Shorts. Il reste les vidéos avec leur voix originale.',
       ],
       figure: 'feed',
       after: [
         'L’extension s’occupe aussi du reste de l’écran : titres, résultats et publications en français sont floutés, traduits en anglais ou retirés, selon le niveau choisi (Partiel ou Total). Et les messages que vous écrivez en anglais sur ChatGPT, Gmail ou WhatsApp Web sont corrigés, avec des explications.',
-        'Ce qu’elle ne fait pas : Active Immersion fonctionne dans le navigateur de l’ordinateur (Chrome, Edge, Brave et Firefox 140 ou plus récent), pas dans l’application mobile ni sur TV, et elle ne change pas l’audio d’une vidéo ouverte directement depuis un lien. Dans ces cas, suivez les étapes ci-dessus.',
+        'Ce qu’elle ne fait pas : English Subtitles fonctionne dans le navigateur de l’ordinateur (Chrome, Edge, Brave et Firefox 140 ou plus récent), pas dans l’application mobile ni sur TV, et elle ne change pas l’audio d’une vidéo ouverte directement depuis un lien. Dans ces cas, suivez les étapes ci-dessus.',
       ],
       cta: true,
     },
@@ -107,8 +107,8 @@ export const fr: PostCopy = {
       a: 'À son lancement, en décembre 2024, il couvrait l’anglais, l’espagnol, le français, l’allemand, l’hindi, l’indonésien, l’italien, le japonais et le portugais, et la liste s’est allongée depuis. La liste actuelle se trouve dans l’article d’aide YouTube sur le doublage automatique.',
     },
     {
-      q: 'Active Immersion est-il gratuit ?',
-      a: 'Active Immersion propose 7 jours gratuits, tout inclus et sans carte. Ensuite, il coûte 4,99 $ US par mois et peut être résilié à tout moment.',
+      q: 'English Subtitles est-il gratuit ?',
+      a: 'La nouvelle version d’English Subtitles est gratuite au lancement et arrive bientôt ; la version actuelle devient payante après 7 jours.',
     },
   ],
   sources: [
@@ -143,7 +143,7 @@ export const fr: PostCopy = {
       caption: 'Avec l’anglais parmi vos langues préférées, les vidéos enregistrées en anglais sont lues avec l’audio original.',
     },
     feed: {
-      label: 'youtube.com, avec Active Immersion',
+      label: 'youtube.com, avec English Subtitles',
       removed: 'doublée · retirée',
       rows: [
         { title: '10 habitudes simples qui vont changer votre quotidien', dubbed: true },

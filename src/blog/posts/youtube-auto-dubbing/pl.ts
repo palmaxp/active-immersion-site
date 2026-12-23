@@ -82,13 +82,13 @@ export const pl: PostCopy = {
       id: 'strona-glowna',
       h2: 'Jak usunąć filmy z dubbingiem ze strony głównej YouTube?',
       body: [
-        'Ustawienia YouTube tego nie umożliwiają. Tu pojawia się <strong>Active Immersion</strong>, rozszerzenie do Chrome i Firefoksa stworzone do nauki angielskiego z internetem, z którego już korzystasz.',
-        'Przy włączonej immersji Active Immersion usuwa z listy filmy oznaczone jako automatycznie dubbingowane: na stronie głównej, w propozycjach obok filmu, w wyszukiwarce i na półce Shorts. Zostają filmy z oryginalnym głosem.',
+        'Ustawienia YouTube tego nie umożliwiają. Tu pojawia się <strong>English Subtitles</strong>, rozszerzenie do Chrome i Firefoksa stworzone do nauki angielskiego z internetem, z którego już korzystasz.',
+        'Przy włączonej immersji English Subtitles usuwa z listy filmy oznaczone jako automatycznie dubbingowane: na stronie głównej, w propozycjach obok filmu, w wyszukiwarce i na półce Shorts. Zostają filmy z oryginalnym głosem.',
       ],
       figure: 'feed',
       after: [
         'Rozszerzenie zajmuje się też resztą ekranu: polskie tytuły, wyniki i posty są rozmywane, tłumaczone na angielski albo usuwane, zależnie od wybranego poziomu (Częściowa lub Pełna). A wiadomości, które piszesz po angielsku w ChatGPT, Gmailu czy WhatsApp Web, dostają poprawki z wyjaśnieniem.',
-        'Czego nie robi: Active Immersion działa w przeglądarce na komputerze (Chrome, Edge, Brave i Firefox 140 lub nowszy), nie w aplikacji na telefon ani telewizor, i nie zmienia dźwięku filmu otwartego bezpośrednio z linku. W takich przypadkach skorzystaj z kroków opisanych wyżej.',
+        'Czego nie robi: English Subtitles działa w przeglądarce na komputerze (Chrome, Edge, Brave i Firefox 140 lub nowszy), nie w aplikacji na telefon ani telewizor, i nie zmienia dźwięku filmu otwartego bezpośrednio z linku. W takich przypadkach skorzystaj z kroków opisanych wyżej.',
       ],
       cta: true,
     },
@@ -107,8 +107,8 @@ export const pl: PostCopy = {
       a: 'Przy premierze w grudniu 2024 roku obejmował angielski, hiszpański, francuski, niemiecki, hindi, indonezyjski, włoski, japoński i portugalski, a lista od tamtej pory się wydłużyła. Aktualna lista jest w artykule pomocy YouTube o automatycznym dubbingu.',
     },
     {
-      q: 'Czy Active Immersion jest darmowy?',
-      a: 'Active Immersion ma 7 dni za darmo, ze wszystkimi funkcjami i bez karty. Potem kosztuje 4,99 USD miesięcznie i można go anulować w dowolnym momencie.',
+      q: 'Czy English Subtitles jest darmowy?',
+      a: 'Nowa wersja English Subtitles jest darmowa na start i wkrótce się pojawi; obecna jest płatna po 7 dniach.',
     },
   ],
   sources: [
@@ -143,7 +143,7 @@ export const pl: PostCopy = {
       caption: 'Gdy angielski jest wśród preferowanych języków, filmy nagrane po angielsku odtwarzają się z oryginalnym dźwiękiem.',
     },
     feed: {
-      label: 'youtube.com, z Active Immersion',
+      label: 'youtube.com, z English Subtitles',
       removed: 'dubbing · usunięty',
       rows: [
         { title: '10 prostych nawyków, które zmienią Twoją codzienność', dubbed: true },

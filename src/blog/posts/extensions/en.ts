@@ -9,7 +9,7 @@ export const en: PostCopy = {
   description: 'Dual subtitles, word swaps, grammar checkers, translators or immersion: what each type of English-learning extension does, who it suits and its limits.',
   dek: 'There are extensions for series, for vocabulary, for writing and for taking your own language off the screen. Each type solves a different part of the problem.',
   answer:
-    'No single extension does everything: pick by what you do most in your browser. For series and videos, dual-subtitle extensions such as Language Reactor. For a first contact with vocabulary, extensions that swap some words on the page, such as Toucan by Babbel. For better writing, checkers such as Grammarly and LanguageTool. Translators help you understand but do not teach. Immersion extensions such as Active Immersion take your own language off the screen and combine writing corrections with word reviews.',
+    'No single extension does everything: pick by what you do most in your browser. For series and videos, dual-subtitle extensions such as Language Reactor. For a first contact with vocabulary, extensions that swap some words on the page, such as Toucan by Babbel. For better writing, checkers such as Grammarly and LanguageTool. Translators help you understand but do not teach. Immersion extensions such as English Subtitles take your own language off the screen and combine writing corrections with word reviews.',
   sections: [
     {
       id: 'types',
@@ -22,7 +22,7 @@ export const en: PostCopy = {
           ['Word swaps', 'Replaces some words on the page with the language you are learning', 'Toucan (Babbel)', 'A first contact with vocabulary', 'Few words per page; the rest stays in your language'],
           ['Grammar checker', 'Flags grammar and style mistakes in what you write', 'Grammarly, LanguageTool', 'People who already write in English at work', 'Fixes the text, but the mistake does not come back for practice'],
           ['Translator', 'Translates the page or the selected text', 'Google Translate', 'Understanding a text in a hurry', 'Solves it instantly, but does not teach and reinforces translating'],
-          ['Immersion', 'Takes your language off the screen, corrects what you write and reviews saved words', 'Active Immersion', 'People who want to spend the day in English', 'Computer only; paid after a 7-day free trial'],
+          ['Immersion', 'Takes your language off the screen, corrects what you write and reviews saved words', 'English Subtitles', 'People who want to spend the day in English', 'Computer only; new version free at launch'],
         ],
       },
     },
@@ -40,7 +40,7 @@ export const en: PostCopy = {
       h2: 'Which extension corrects the English I write?',
       body: [
         'Checkers such as Grammarly and LanguageTool flag grammar and style mistakes as you type, and they are great for getting a work email right. Their weak point for learners is that the correction passes by: you accept the suggestion and the mistake never comes back for practice.',
-        'Active Immersion’s Writing Coach does a different job: it corrects the message you sent in English, explains why (in your language if you want), and each correction can become a review card. Spacing reviews over time helps memory, according to a <a href="' + SRC.cepeda + '">meta-analysis by Cepeda and colleagues (2006)</a>.',
+        'English Subtitles’s Writing Coach does a different job: it corrects the message you sent in English, explains why (in your language if you want), and each correction can become a review card. Spacing reviews over time helps memory, according to a <a href="' + SRC.cepeda + '">meta-analysis by Cepeda and colleagues (2006)</a>.',
       ],
     },
     {
@@ -52,14 +52,14 @@ export const en: PostCopy = {
         '<strong>Intermediate (B1–B2):</strong> English-only subtitles, your language blurred on pages (one click to see it) and one message in English a day.',
         '<strong>Advanced (C1–C2):</strong> total immersion, none of your language on screen, and a checker to polish your writing.',
       ],
-      after: ['In Active Immersion, picking your level at install applies this setup, and you can change it later.'],
+      after: ['In English Subtitles, picking your level at install applies this setup, and you can change it later.'],
     },
     {
       id: 'together',
       h2: 'Can you use more than one extension at the same time?',
       body: [
         'Yes, and it is often the best combination: one extension for series and another for the rest of the browser. If a page looks odd with both on, turn one of them off on that site only.',
-        '<strong>Active Immersion</strong> covers the rest of the browser: it takes your language off pages, YouTube and searches, shows the translation when you double-click an English word, and saves the word with its sentence to review on the right day.',
+        '<strong>English Subtitles</strong> covers the rest of the browser: it takes your language off pages, YouTube and searches, shows the translation when you double-click an English word, and saves the word with its sentence to review on the right day.',
       ],
       figure: 'lookup',
       after: ['It works in Chrome, Edge, Brave and Firefox 140 or newer, on a computer.'],
@@ -69,7 +69,7 @@ export const en: PostCopy = {
   faq: [
     {
       q: 'Is there a free extension to learn English?',
-      a: 'Yes. Language Reactor has a free plan, and browser translators and dictionaries are free too. Active Immersion has a 7-day free trial with no card, then costs US$ 4.99 a month.',
+      a: 'Yes. Language Reactor has a free plan, and browser translators and dictionaries are free too. The new English Subtitles is free at launch and on its way to the stores; the version there today is paid after a 7-day free trial.',
     },
     {
       q: 'Do Chrome extensions work on phones?',

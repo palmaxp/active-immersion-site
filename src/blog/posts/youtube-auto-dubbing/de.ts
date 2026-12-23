@@ -82,13 +82,13 @@ export const de: PostCopy = {
       id: 'startseite',
       h2: 'Wie entferne ich synchronisierte Videos von der YouTube-Startseite?',
       body: [
-        'Mit den YouTube-Einstellungen geht das nicht. Hier kommt <strong>Active Immersion</strong> ins Spiel, eine Erweiterung für Chrome und Firefox, mit der du Englisch mit dem Internet lernst, das du ohnehin nutzt.',
-        'Bei eingeschalteter Immersion entfernt Active Immersion Videos mit dem Hinweis auf automatische Synchronisation aus der Liste: auf der Startseite, in den Vorschlägen neben dem Video, in der Suche und in der Shorts-Leiste. Übrig bleiben Videos mit ihrer Originalstimme.',
+        'Mit den YouTube-Einstellungen geht das nicht. Hier kommt <strong>English Subtitles</strong> ins Spiel, eine Erweiterung für Chrome und Firefox, mit der du Englisch mit dem Internet lernst, das du ohnehin nutzt.',
+        'Bei eingeschalteter Immersion entfernt English Subtitles Videos mit dem Hinweis auf automatische Synchronisation aus der Liste: auf der Startseite, in den Vorschlägen neben dem Video, in der Suche und in der Shorts-Leiste. Übrig bleiben Videos mit ihrer Originalstimme.',
       ],
       figure: 'feed',
       after: [
         'Die Erweiterung kümmert sich auch um den Rest des Bildschirms: deutsche Titel, Ergebnisse und Beiträge werden je nach gewählter Stufe (Teilweise oder Total) unscharf gemacht, ins Englische übersetzt oder entfernt. Und was du auf Englisch in ChatGPT, Gmail oder WhatsApp Web schreibst, wird mit Erklärung korrigiert.',
-        'Was sie nicht kann: Active Immersion läuft im Browser am Computer (Chrome, Edge, Brave und Firefox 140 oder neuer), nicht in der Handy- oder TV-App, und sie wechselt nicht den Ton eines Videos, das du direkt über einen Link öffnest. Für diese Fälle nutzt du die Schritte oben.',
+        'Was sie nicht kann: English Subtitles läuft im Browser am Computer (Chrome, Edge, Brave und Firefox 140 oder neuer), nicht in der Handy- oder TV-App, und sie wechselt nicht den Ton eines Videos, das du direkt über einen Link öffnest. Für diese Fälle nutzt du die Schritte oben.',
       ],
       cta: true,
     },
@@ -107,8 +107,8 @@ export const de: PostCopy = {
       a: 'Beim Start im Dezember 2024 umfasste sie Englisch, Spanisch, Französisch, Deutsch, Hindi, Indonesisch, Italienisch, Japanisch und Portugiesisch, seitdem ist die Liste gewachsen. Die aktuelle Liste steht im YouTube-Hilfeartikel zur automatischen Synchronisation.',
     },
     {
-      q: 'Ist Active Immersion kostenlos?',
-      a: 'Active Immersion kannst du 7 Tage kostenlos testen, mit allen Funktionen und ohne Karte. Danach kostet es 4,99 US-Dollar im Monat und ist jederzeit kündbar.',
+      q: 'Ist English Subtitles kostenlos?',
+      a: 'Die neue Version von English Subtitles ist zum Start kostenlos und kommt bald; die aktuelle Version kostet nach 7 Tagen Geld.',
     },
   ],
   sources: [
@@ -143,7 +143,7 @@ export const de: PostCopy = {
       caption: 'Mit Englisch unter den bevorzugten Sprachen laufen englische Videos im Originalton.',
     },
     feed: {
-      label: 'youtube.com, mit Active Immersion',
+      label: 'youtube.com, mit English Subtitles',
       removed: 'synchronisiert · entfernt',
       rows: [
         { title: '10 einfache Gewohnheiten, die deinen Alltag verändern', dubbed: true },

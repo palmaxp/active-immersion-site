@@ -82,13 +82,13 @@ export const en: PostCopy = {
       id: 'home-page',
       h2: 'How do I remove dubbed videos from the YouTube home page?',
       body: [
-        'YouTube’s settings cannot do it. This is where <strong>Active Immersion</strong> comes in: an extension for Chrome and Firefox made for learning English from the internet you already use.',
-        'With immersion on, Active Immersion removes videos with the auto-dubbed label from the list: on the home page, in <b class="ui">Up next</b>, in search and on the Shorts shelf. What remains are videos with their original voice.',
+        'YouTube’s settings cannot do it. This is where <strong>English Subtitles</strong> comes in: an extension for Chrome and Firefox made for learning English from the internet you already use.',
+        'With immersion on, English Subtitles removes videos with the auto-dubbed label from the list: on the home page, in <b class="ui">Up next</b>, in search and on the Shorts shelf. What remains are videos with their original voice.',
       ],
       figure: 'feed',
       after: [
         'The extension also handles the rest of the screen: titles, results and posts in your native language are blurred, translated into English or removed, depending on the level you choose (Partial or Total). And the messages you write in English on ChatGPT, Gmail or WhatsApp Web get corrected, with explanations.',
-        'What it does not do: Active Immersion works in the computer browser (Chrome, Edge, Brave and Firefox 140 or newer), not in the phone or TV app, and it does not switch the audio of a video you open directly from a link. For those cases, use the steps above.',
+        'What it does not do: English Subtitles works in the computer browser (Chrome, Edge, Brave and Firefox 140 or newer), not in the phone or TV app, and it does not switch the audio of a video you open directly from a link. For those cases, use the steps above.',
       ],
       cta: true,
     },
@@ -107,8 +107,8 @@ export const en: PostCopy = {
       a: 'At launch in December 2024 it covered English, French, German, Hindi, Indonesian, Italian, Japanese, Portuguese and Spanish, and the list has grown since. The current list is in YouTube Help’s automatic dubbing article.',
     },
     {
-      q: 'Is Active Immersion free?',
-      a: 'Active Immersion has a 7-day free trial with everything included and no card. After that it costs US$ 4.99 a month and can be cancelled anytime.',
+      q: 'Is English Subtitles free?',
+      a: 'The new English Subtitles is free at launch and on its way to the stores; the version there today is paid after a 7-day free trial.',
     },
   ],
   sources: [
@@ -143,7 +143,7 @@ export const en: PostCopy = {
       caption: 'With English among your preferred languages, videos recorded in English play in their original audio.',
     },
     feed: {
-      label: 'youtube.com, with Active Immersion',
+      label: 'youtube.com, with English Subtitles',
       removed: 'dubbed · removed',
       rows: [
         { title: '10 hábitos simples que cambiarán tu rutina', dubbed: true },

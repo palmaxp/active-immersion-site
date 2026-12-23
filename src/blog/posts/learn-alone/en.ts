@@ -58,7 +58,7 @@ export const en: PostCopy = {
       id: 'browser',
       h2: 'How do you turn your browser into an English class?',
       body: [
-        'You already spend hours in your browser; <strong>Active Immersion</strong> makes those hours count. The extension takes your native language off the screen (blurred, translated into English or removed, depending on the level), shows the translation when you double-click an English word and saves the word with its sentence for review.',
+        'You already spend hours in your browser; <strong>English Subtitles</strong> makes those hours count. The extension takes your native language off the screen (blurred, translated into English or removed, depending on the level), shows the translation when you double-click an English word and saves the word with its sentence for review.',
         'It follows the plan above: on day one it asks for a single review, and the goals grow over the first week. When you pick your level (A1 to C2), the extension sets up immersion, explanations and daily goals, and you can change all of it later.',
       ],
       figure: 'lookup',
@@ -105,7 +105,7 @@ export const en: PostCopy = {
         { day: 'Day 6', plan: '15 reviews · 12 min reading · 3 messages' },
         { day: 'Day 7', plan: '20 reviews · 15 min reading · 3 messages' },
       ],
-      caption: 'The first week in Active Immersion with the B1 goals: it starts almost effortless and grows every day.',
+      caption: 'The first week in English Subtitles with the B1 goals: it starts almost effortless and grows every day.',
     },
     lookup: { before: 'The instructions were ', word: 'confusing', after: ', so I asked for help.', phonetic: '/kənˈfjuːzɪŋ/', lang: 'Español', translation: 'confusas', save: 'Save with this sentence', caption: 'Double-click an English word: the translation appears and the word is saved with its sentence. Here, for a Spanish speaker.' },
   },

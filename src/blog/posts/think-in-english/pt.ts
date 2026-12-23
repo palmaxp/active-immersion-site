@@ -60,7 +60,7 @@ export const pt: PostCopy = {
       id: 'no-navegador',
       h2: 'Como o navegador pode ajudar você a pensar em inglês?',
       body: [
-        'Boa parte do seu contato com qualquer língua hoje acontece na tela. O <strong>Active Immersion</strong> é uma extensão para Chrome e Firefox que usa isso a favor do inglês: o português da página fica borrado, traduzido para o inglês ou some, conforme o nível que você escolher.',
+        'Boa parte do seu contato com qualquer língua hoje acontece na tela. O <strong>English Subtitles</strong> é uma extensão para Chrome e Firefox que usa isso a favor do inglês: o português da página fica borrado, traduzido para o inglês ou some, conforme o nível que você escolher.',
         'Ao dar dois cliques numa palavra em inglês, você vê a tradução e salva a palavra junto com a frase em que ela apareceu. Na revisão, a extensão pede que você pense no significado antes de ver a resposta, que é justamente o treino de ir direto ao sentido.',
       ],
       figure: 'lookup',

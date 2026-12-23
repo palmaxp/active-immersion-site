@@ -35,7 +35,7 @@ const og = `${SITE}og-${lang === 'pt' ? 'pt' : 'en'}.png`;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
-    <meta property="og:site_name" content="Active Immersion" />
+    <meta property="og:site_name" content="English Subtitles" />
     <meta property="og:image" content={og} />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
@@ -48,9 +48,9 @@ const og = `${SITE}og-${lang === 'pt' ? 'pt' : 'en'}.png`;
   </head>
   <body>
     <header class="bar scrolled">
-      <a class="brand" href={`${base}${landingPrefix(lang)}`} aria-label={`Active Immersion · ${ui.home}`}>
+      <a class="brand" href={`${base}${landingPrefix(lang)}`} aria-label={`English Subtitles · ${ui.home}`}>
         <img src={`${base}icon-128.png`} width="28" height="28" alt="" />
-        <span>Active Immersion</span>
+        <span>English Subtitles</span>
       </a>
       <nav class="bar-actions">
         <a class="switch" href={`${base}${prefix(lang)}blog/`}>{ui.blog}</a>
@@ -62,7 +62,7 @@ const og = `${SITE}og-${lang === 'pt' ? 'pt' : 'en'}.png`;
 
     <footer class="foot">
       <div class="wrap foot-grid">
-        <a class="brand" href={`${base}${landingPrefix(lang)}`}><img src={`${base}icon-128.png`} width="24" height="24" alt="" /><span>Active Immersion</span></a>
+        <a class="brand" href={`${base}${landingPrefix(lang)}`}><img src={`${base}icon-128.png`} width="24" height="24" alt="" /><span>English Subtitles</span></a>
         <nav>
           <a href={`${base}${prefix(lang)}blog/`}>{ui.blog}</a>
           <a href={`${base}privacy/`}>{ui.privacy}</a>

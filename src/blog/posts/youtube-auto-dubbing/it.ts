@@ -82,13 +82,13 @@ export const it: PostCopy = {
       id: 'home',
       h2: 'Come tolgo i video doppiati dalla home di YouTube?',
       body: [
-        'Con le impostazioni di YouTube non si può. Qui entra in gioco <strong>Active Immersion</strong>, un’estensione per Chrome e Firefox pensata per imparare l’inglese con l’internet che usi già.',
-        'Con l’immersione attiva, Active Immersion toglie dall’elenco i video con la dicitura di doppiaggio automatico: nella home, nei suggerimenti accanto al video, nella ricerca e nella fila degli Shorts. Restano i video con la loro voce originale.',
+        'Con le impostazioni di YouTube non si può. Qui entra in gioco <strong>English Subtitles</strong>, un’estensione per Chrome e Firefox pensata per imparare l’inglese con l’internet che usi già.',
+        'Con l’immersione attiva, English Subtitles toglie dall’elenco i video con la dicitura di doppiaggio automatico: nella home, nei suggerimenti accanto al video, nella ricerca e nella fila degli Shorts. Restano i video con la loro voce originale.',
       ],
       figure: 'feed',
       after: [
         'L’estensione si occupa anche del resto dello schermo: titoli, risultati e post in italiano vengono sfocati, tradotti in inglese o rimossi, in base al livello scelto (Parziale o Totale). E i messaggi che scrivi in inglese su ChatGPT, Gmail o WhatsApp Web vengono corretti, con una spiegazione.',
-        'Cosa non fa: Active Immersion funziona nel browser del computer (Chrome, Edge, Brave e Firefox 140 o successivo), non nell’app per telefono o TV, e non cambia l’audio di un video aperto direttamente da un link. In questi casi, usa i passaggi qui sopra.',
+        'Cosa non fa: English Subtitles funziona nel browser del computer (Chrome, Edge, Brave e Firefox 140 o successivo), non nell’app per telefono o TV, e non cambia l’audio di un video aperto direttamente da un link. In questi casi, usa i passaggi qui sopra.',
       ],
       cta: true,
     },
@@ -107,8 +107,8 @@ export const it: PostCopy = {
       a: 'Al lancio, a dicembre 2024, copriva inglese, spagnolo, francese, tedesco, hindi, indonesiano, italiano, giapponese e portoghese, e l’elenco è cresciuto da allora. L’elenco aggiornato è nell’articolo della guida di YouTube sul doppiaggio automatico.',
     },
     {
-      q: 'Active Immersion è gratuito?',
-      a: 'Active Immersion offre 7 giorni gratis con tutto incluso e senza carta. Dopo costa 4,99 dollari USA al mese e puoi disdire quando vuoi.',
+      q: 'English Subtitles è gratuito?',
+      a: 'La nuova versione di English Subtitles è gratis al lancio ed è in arrivo; quella attuale diventa a pagamento dopo 7 giorni.',
     },
   ],
   sources: [
@@ -143,7 +143,7 @@ export const it: PostCopy = {
       caption: 'Con l’inglese tra le lingue preferite, i video registrati in inglese partono con l’audio originale.',
     },
     feed: {
-      label: 'youtube.com, con Active Immersion',
+      label: 'youtube.com, con English Subtitles',
       removed: 'doppiato · rimosso',
       rows: [
         { title: '10 abitudini semplici che cambieranno la tua routine', dubbed: true },

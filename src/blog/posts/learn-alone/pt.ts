@@ -67,7 +67,7 @@ export const pt: PostCopy = {
       id: 'navegador',
       h2: 'Como transformar o navegador numa aula de inglês?',
       body: [
-        'Você já passa horas no navegador; o <strong>Active Immersion</strong> faz essas horas contarem. A extensão tira o português da tela (borrado, traduzido para o inglês ou removido, conforme o nível), mostra a tradução quando você dá dois cliques numa palavra em inglês e salva a palavra com a frase para revisar.',
+        'Você já passa horas no navegador; o <strong>English Subtitles</strong> faz essas horas contarem. A extensão tira o português da tela (borrado, traduzido para o inglês ou removido, conforme o nível), mostra a tradução quando você dá dois cliques numa palavra em inglês e salva a palavra com a frase para revisar.',
         'Ela segue o plano acima: no primeiro dia pede uma revisão só, e as metas crescem durante a primeira semana. Ao escolher o seu nível (de A1 a C2), a extensão já configura a imersão, as explicações e as metas diárias, e dá para mudar tudo depois.',
       ],
       figure: 'lookup',
@@ -115,7 +115,7 @@ export const pt: PostCopy = {
         { day: 'Dia 6', plan: '15 revisões · 12 min lendo · 3 mensagens' },
         { day: 'Dia 7', plan: '20 revisões · 15 min lendo · 3 mensagens' },
       ],
-      caption: 'A primeira semana no Active Immersion, com as metas do nível B1: começa quase sem esforço e cresce a cada dia.',
+      caption: 'A primeira semana no English Subtitles, com as metas do nível B1: começa quase sem esforço e cresce a cada dia.',
     },
     lookup: { before: 'The instructions were ', word: 'confusing', after: ', so I asked for help.', phonetic: '/kənˈfjuːzɪŋ/', lang: 'Português', translation: 'confusas', save: 'Salvar com esta frase', caption: 'Dois cliques numa palavra em inglês: a tradução aparece e a palavra é salva com a frase.' },
   },

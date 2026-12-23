@@ -19,7 +19,7 @@ export const TURNSTILE_SITE_KEY = '';
 
 const pt = {
   meta: {
-    title: 'Active Immersion · Aprenda inglês com a internet que você já usa',
+    title: 'English Subtitles · Aprenda inglês com a internet que você já usa',
     description:
       'Extensão para Chrome e Firefox que esconde o português enquanto você navega, corrige o seu inglês e revisa palavras novas. 7 dias grátis, sem cartão.',
     og: 'og-pt.png',
@@ -41,7 +41,7 @@ const pt = {
     del: 'Aprenda inglês estudando.',
     ins: 'Aprenda inglês com a internet que você já usa.',
     lead:
-      'O Active Immersion é uma extensão para Chrome e Firefox que esconde o português enquanto você navega, corrige o que você escreve em inglês e transforma palavras novas em revisões rápidas. Uns 10 minutos por dia, sem abrir mais nenhum app.',
+      'O English Subtitles é uma extensão para Chrome e Firefox que esconde o português enquanto você navega, corrige o que você escreve em inglês e transforma palavras novas em revisões rápidas. Uns 10 minutos por dia, sem abrir mais nenhum app.',
     ready: 'Pronto para instalar',
     checks: ['7 dias grátis, com tudo liberado', 'Sem cartão para começar', 'Cancele quando quiser'],
     rating: '5,0 na Chrome Web Store',
@@ -79,8 +79,8 @@ const pt = {
     },
   ],
   day: {
-    h: 'Como é um dia usando o Active Immersion?',
-    p: 'Com o Active Immersion, a rotina continua a mesma e só o idioma muda: o YouTube, o Gmail, a Wikipedia e o ChatGPT que você já usa viram prática de inglês. Veja um dia de exemplo:',
+    h: 'Como é um dia usando o English Subtitles?',
+    p: 'Com o English Subtitles, a rotina continua a mesma e só o idioma muda: o YouTube, o Gmail, a Wikipedia e o ChatGPT que você já usa viram prática de inglês. Veja um dia de exemplo:',
     label: 'dia de exemplo',
     items: [
       { time: '08:10', place: 'YouTube', del: 'Recomendações em português', ins: 'Só vídeos em inglês, sem os dublados automaticamente' },
@@ -91,12 +91,12 @@ const pt = {
     ],
   },
   how: {
-    h: 'Como o Active Immersion funciona?',
-    a: 'O Active Immersion é uma extensão de navegador que faz três coisas automaticamente em qualquer site: esconde o português em três níveis (Nenhum, Parcial e Total), corrige o inglês que você escreve com o Writing Coach e salva palavras novas para revisar com repetição espaçada (algoritmo FSRS).',
+    h: 'Como o English Subtitles funciona?',
+    a: 'O English Subtitles é uma extensão de navegador que faz três coisas automaticamente em qualquer site: esconde o português em três níveis (Nenhum, Parcial e Total), corrige o inglês que você escreve com o Writing Coach e salva palavras novas para revisar com repetição espaçada (algoritmo FSRS).',
     blocks: [
       {
-        h: 'Como o Active Immersion esconde o português?',
-        p: 'O Active Immersion detecta o português no próprio navegador e, conforme o nível escolhido, deixa o texto borrado, traduzido ou remove vídeos, resultados e posts, inclusive os vídeos dublados automaticamente no YouTube. Para usar o português num site, um clique no ícone da extensão libera o site.',
+        h: 'Como o English Subtitles esconde o português?',
+        p: 'O English Subtitles detecta o português no próprio navegador e, conforme o nível escolhido, deixa o texto borrado, traduzido ou remove vídeos, resultados e posts, inclusive os vídeos dublados automaticamente no YouTube. Para usar o português num site, um clique no ícone da extensão libera o site.',
         levels: ['Nenhum', 'Parcial', 'Total'],
         levelHelp: [
           'Nada é escondido. Só correção, consulta de palavras e revisões.',
@@ -107,14 +107,14 @@ const pt = {
       },
       {
         h: 'Como o Writing Coach corrige o meu inglês?',
-        p: 'O Writing Coach do Active Immersion lê as mensagens em inglês que você envia no ChatGPT, Gmail, WhatsApp Web, Slack e outros sites, dá uma nota de 0 a 100, mostra cada correção e explica o porquê, em português se você quiser. O Writing Coach nunca lê senhas, formulários, bancos ou sites do governo.',
+        p: 'O Writing Coach do English Subtitles lê as mensagens em inglês que você envia no ChatGPT, Gmail, WhatsApp Web, Slack e outros sites, dá uma nota de 0 a 100, mostra cada correção e explica o porquê, em português se você quiser. O Writing Coach nunca lê senhas, formulários, bancos ou sites do governo.',
         typed: 'Can you send me the report until friday?',
         fixed: 'Can you send me the report by Friday?',
         why: '“Until” fala de duração; para prazo, use “by”.',
       },
       {
-        h: 'Como o Active Immersion ajuda a lembrar as palavras?',
-        p: 'No Active Immersion, um clique duplo em qualquer palavra em inglês mostra significado, pronúncia e um exemplo, e salva um cartão com a frase onde você encontrou a palavra. A revisão usa repetição espaçada (FSRS) para trazer cada palavra de volta pouco antes de você esquecer.',
+        h: 'Como o English Subtitles ajuda a lembrar as palavras?',
+        p: 'No English Subtitles, um clique duplo em qualquer palavra em inglês mostra significado, pronúncia e um exemplo, e salva um cartão com a frase onde você encontrou a palavra. A revisão usa repetição espaçada (FSRS) para trazer cada palavra de volta pouco antes de você esquecer.',
         sentence: 'Most adults struggle with a new language because they only meet it in class.',
         word: 'struggle',
         meaning: 'ter dificuldade, lutar',
@@ -130,10 +130,10 @@ const pt = {
     shots: { alt: ['A extensão mostrando o significado de uma palavra numa página', 'O Writing Coach corrigindo uma mensagem', 'Uma revisão de palavra'] },
   },
   versus: {
-    h: 'Qual é a diferença entre o Active Immersion e um curso ou app de inglês?',
-    a: 'A diferença está em onde a prática acontece: cursos e apps de lição criam um horário separado para estudar, e o Active Immersion transforma o que você já faz no navegador em prática de inglês. Isso pesa no Brasil, que está na faixa de baixa proficiência do EF English Proficiency Index 2025, com 482 pontos.',
+    h: 'Qual é a diferença entre o English Subtitles e um curso ou app de inglês?',
+    a: 'A diferença está em onde a prática acontece: cursos e apps de lição criam um horário separado para estudar, e o English Subtitles transforma o que você já faz no navegador em prática de inglês. Isso pesa no Brasil, que está na faixa de baixa proficiência do EF English Proficiency Index 2025, com 482 pontos.',
     source: 'Fonte: EF EPI 2025, Brasil',
-    cols: ['Jeito de sempre', 'Com o Active Immersion'],
+    cols: ['Jeito de sempre', 'Com o English Subtitles'],
     rows: [
       { del: 'Estudar em horário marcado, quando der', ins: 'Praticar o dia inteiro, no que você já faz' },
       { del: 'Frases de livro que você nunca vai usar', ins: 'O seu YouTube, os seus e-mails, as suas conversas' },
@@ -143,21 +143,21 @@ const pt = {
     ],
   },
   control: {
-    h: 'Dá para pausar o Active Immersion?',
-    p: 'Sim. O Active Immersion permite pausas de 5, 10 ou 15 minutos (ou mais), mas pede alguns segundos de respiração antes e encerra a pausa sozinho. O modo compromisso trava o nível por alguns dias, e liberar o português num site continua sendo um clique.',
+    h: 'Dá para pausar o English Subtitles?',
+    p: 'Sim. O English Subtitles permite pausas de 5, 10 ou 15 minutos (ou mais), mas pede alguns segundos de respiração antes e encerra a pausa sozinho. O modo compromisso trava o nível por alguns dias, e liberar o português num site continua sendo um clique.',
     points: ['Liberar o português num site: um clique', 'Pausa com tempo marcado, que volta sozinha', 'Atalho Alt+Shift+I para pausar em qualquer página'],
     alt: 'A tela de pausa da extensão pedindo para respirar antes',
   },
   proof: {
-    h: 'Quem criou o Active Immersion?',
-    a: 'O Active Immersion foi criado por João Palma, que está aprendendo inglês com a própria extensão.',
+    h: 'Quem criou o English Subtitles?',
+    a: 'O English Subtitles foi criado por João Palma, que está aprendendo inglês com a própria extensão.',
     stars: '5,0 na Chrome Web Store',
-    who: 'João · criador do Active Immersion',
-    note: 'Eu criei o Active Immersion porque estou aprendendo inglês e queria praticar no que eu já faço todo dia, não só em aula. Uso todos os dias, e o meu professor de inglês achou incrível.',
+    who: 'João · criador do English Subtitles',
+    note: 'Eu criei o English Subtitles porque estou aprendendo inglês e queria praticar no que eu já faço todo dia, não só em aula. Uso todos os dias, e o meu professor de inglês achou incrível.',
   },
   price: {
-    h: 'Quanto custa o Active Immersion?',
-    p: 'O Active Immersion custa R$ 19,90 por mês no Brasil e US$ 4.99 por mês nos outros países, depois de 7 dias grátis com tudo liberado e sem cartão. A assinatura é cobrada pelo Stripe e pode ser cancelada quando você quiser.',
+    h: 'Quanto custa o English Subtitles?',
+    p: 'O English Subtitles custa R$ 19,90 por mês no Brasil e US$ 4.99 por mês nos outros países, depois de 7 dias grátis com tudo liberado e sem cartão. A assinatura é cobrada pelo Stripe e pode ser cancelada quando você quiser.',
     amount: 'R$ 19,90',
     per: '/mês',
     daily: 'menos de R$ 0,67 por dia',
@@ -174,8 +174,8 @@ const pt = {
     ],
   },
   privacy: {
-    h: 'O Active Immersion é seguro para os meus dados?',
-    a: 'Sim. O Active Immersion não mostra anúncios, não usa rastreamento e não vende dados; o texto só vai para a IA quando precisa ser corrigido ou traduzido.',
+    h: 'O English Subtitles é seguro para os meus dados?',
+    a: 'Sim. O English Subtitles não mostra anúncios, não usa rastreamento e não vende dados; o texto só vai para a IA quando precisa ser corrigido ou traduzido.',
     points: [
       'Sem anúncios, sem rastreamento, sem venda de dados.',
       'O texto só vai para a IA quando precisa ser corrigido ou traduzido.',
@@ -184,16 +184,16 @@ const pt = {
     link: 'Ler a política de privacidade',
   },
   faq: {
-    h: 'Perguntas frequentes sobre o Active Immersion',
+    h: 'Perguntas frequentes sobre o English Subtitles',
     items: [
-      { q: 'Preciso já saber inglês para usar o Active Immersion?', a: 'O Active Immersion funciona melhor para quem já entende um pouco de inglês, do nível A2 ao C1. Você escolhe o seu nível na extensão, e as explicações do Writing Coach podem vir em português.' },
-      { q: 'O Active Immersion funciona no celular?', a: 'Não. O Active Immersion é uma extensão para computador: funciona no Chrome, no Edge e no Brave pela Chrome Web Store, e no Firefox a partir da versão 140.' },
-      { q: 'O que acontece depois dos 7 dias grátis?', a: 'Depois dos 7 dias, o Active Immersion pede uma assinatura de R$ 19,90 por mês (US$ 4.99 fora do Brasil). Sem assinatura, a extensão para de funcionar, e as suas palavras e o seu progresso ficam guardados na sua conta.' },
-      { q: 'Preciso de cartão para testar o Active Immersion?', a: 'Não. O teste de 7 dias do Active Immersion começa quando você cria a conta com o seu e-mail, sem cartão.' },
-      { q: 'Quantas correções de IA o Active Immersion faz por dia?', a: 'Durante o teste, o Active Immersion faz até 50 correções e traduções com IA por dia; no plano Pro, até 300 por dia.' },
-      { q: 'Como cancelo a assinatura do Active Immersion?', a: 'Na extensão, em Conta → Gerenciar assinatura, você abre o portal do Stripe e cancela quando quiser.' },
-      { q: 'E se eu precisar do português em algum site?', a: 'Clique no ícone do Active Immersion e permita o português naquele site. O site fica liberado até você mudar de ideia.' },
-      { q: 'O Active Immersion funciona se a minha língua não for o português?', a: 'Sim. O Active Immersion funciona com mais de 18 línguas nativas e tem a interface em 19 idiomas.' },
+      { q: 'Preciso já saber inglês para usar o English Subtitles?', a: 'O English Subtitles funciona melhor para quem já entende um pouco de inglês, do nível A2 ao C1. Você escolhe o seu nível na extensão, e as explicações do Writing Coach podem vir em português.' },
+      { q: 'O English Subtitles funciona no celular?', a: 'Não. O English Subtitles é uma extensão para computador: funciona no Chrome, no Edge e no Brave pela Chrome Web Store, e no Firefox a partir da versão 140.' },
+      { q: 'O que acontece depois dos 7 dias grátis?', a: 'Depois dos 7 dias, o English Subtitles pede uma assinatura de R$ 19,90 por mês (US$ 4.99 fora do Brasil). Sem assinatura, a extensão para de funcionar, e as suas palavras e o seu progresso ficam guardados na sua conta.' },
+      { q: 'Preciso de cartão para testar o English Subtitles?', a: 'Não. O teste de 7 dias do English Subtitles começa quando você cria a conta com o seu e-mail, sem cartão.' },
+      { q: 'Quantas correções de IA o English Subtitles faz por dia?', a: 'Durante o teste, o English Subtitles faz até 50 correções e traduções com IA por dia; no plano Pro, até 300 por dia.' },
+      { q: 'Como cancelo a assinatura do English Subtitles?', a: 'Na extensão, em Conta → Gerenciar assinatura, você abre o portal do Stripe e cancela quando quiser.' },
+      { q: 'E se eu precisar do português em algum site?', a: 'Clique no ícone do English Subtitles e permita o português naquele site. O site fica liberado até você mudar de ideia.' },
+      { q: 'O English Subtitles funciona se a minha língua não for o português?', a: 'Sim. O English Subtitles funciona com mais de 18 línguas nativas e tem a interface em 19 idiomas.' },
     ],
   },
   final: {
@@ -201,9 +201,9 @@ const pt = {
     ins: 'Hoje o meu navegador começa por mim.',
     p: '7 dias grátis · sem cartão · cancele quando quiser',
   },
-  footer: { privacy: 'Privacidade', contact: 'Contato', rights: 'Active Immersion' },
+  footer: { privacy: 'Privacidade', contact: 'Contato', rights: 'English Subtitles' },
   byline: {
-    by: 'Por João Palma, criador do Active Immersion',
+    by: 'Por João Palma, criador do English Subtitles',
     updated: 'Atualizado em 27 de setembro de 2026 · extensão na versão 2.0.12',
   },
   mobileBar: 'Funciona no computador',
@@ -211,7 +211,7 @@ const pt = {
 
 const en: typeof pt = {
   meta: {
-    title: 'Active Immersion · Learn English from the internet you already use',
+    title: 'English Subtitles · Learn English from the internet you already use',
     description:
       'Chrome and Firefox extension that hides your native language as you browse, corrects your English and reviews new words. 7 days free, no card.',
     og: 'og-en.png',
@@ -233,7 +233,7 @@ const en: typeof pt = {
     del: 'Learn English by studying.',
     ins: 'Learn English from the internet you already use.',
     lead:
-      'Active Immersion is a Chrome and Firefox extension that hides your native language while you browse, corrects the English you write and turns new words into quick reviews. About 10 minutes a day, with no extra app to open.',
+      'English Subtitles is a Chrome and Firefox extension that hides your native language while you browse, corrects the English you write and turns new words into quick reviews. About 10 minutes a day, with no extra app to open.',
     ready: 'Ready to install',
     checks: ['7 days free, everything included', 'No card to start', 'Cancel anytime'],
     rating: '5.0 on the Chrome Web Store',
@@ -271,8 +271,8 @@ const en: typeof pt = {
     },
   ],
   day: {
-    h: 'What is a day with Active Immersion like?',
-    p: 'With Active Immersion, your routine stays the same and only the language changes: the YouTube, Gmail, Wikipedia and ChatGPT you already use become English practice. Here is an example day:',
+    h: 'What is a day with English Subtitles like?',
+    p: 'With English Subtitles, your routine stays the same and only the language changes: the YouTube, Gmail, Wikipedia and ChatGPT you already use become English practice. Here is an example day:',
     label: 'example day',
     items: [
       { time: '08:10', place: 'YouTube', del: 'Recommendations in your language', ins: 'Only English videos, without the auto-dubbed ones' },
@@ -283,12 +283,12 @@ const en: typeof pt = {
     ],
   },
   how: {
-    h: 'How does Active Immersion work?',
-    a: 'Active Immersion is a browser extension that does three things automatically on any site: it hides your native language at three levels (None, Partial and Total), corrects the English you write with the Writing Coach, and saves new words for spaced-repetition review (the FSRS algorithm).',
+    h: 'How does English Subtitles work?',
+    a: 'English Subtitles is a browser extension that does three things automatically on any site: it hides your native language at three levels (None, Partial and Total), corrects the English you write with the Writing Coach, and saves new words for spaced-repetition review (the FSRS algorithm).',
     blocks: [
       {
-        h: 'How does Active Immersion hide my native language?',
-        p: 'Active Immersion detects your native language inside the browser and, depending on the level you pick, blurs it, translates it or removes videos, results and posts, including YouTube’s auto-dubbed videos. To use your language on a site, one click on the extension icon allows that site.',
+        h: 'How does English Subtitles hide my native language?',
+        p: 'English Subtitles detects your native language inside the browser and, depending on the level you pick, blurs it, translates it or removes videos, results and posts, including YouTube’s auto-dubbed videos. To use your language on a site, one click on the extension icon allows that site.',
         levels: ['None', 'Partial', 'Total'],
         levelHelp: [
           'Nothing is hidden. Just corrections, word lookup and reviews.',
@@ -299,14 +299,14 @@ const en: typeof pt = {
       },
       {
         h: 'How does the Writing Coach correct my English?',
-        p: 'The Active Immersion Writing Coach reads the English messages you send on ChatGPT, Gmail, WhatsApp Web, Slack and other sites, gives a score from 0 to 100, shows each fix and explains why, in your language if you like. The Writing Coach never reads passwords, forms, banks or government sites.',
+        p: 'The English Subtitles Writing Coach reads the English messages you send on ChatGPT, Gmail, WhatsApp Web, Slack and other sites, gives a score from 0 to 100, shows each fix and explains why, in your language if you like. The Writing Coach never reads passwords, forms, banks or government sites.',
         typed: 'Can you send me the report until friday?',
         fixed: 'Can you send me the report by Friday?',
         why: '“Until” is about duration; for a deadline, use “by”.',
       },
       {
-        h: 'How does Active Immersion help me remember words?',
-        p: 'In Active Immersion, double-clicking any English word shows its meaning, pronunciation and an example, and saves a card with the sentence you found it in. Reviews use spaced repetition (FSRS) to bring each word back right before you would forget it.',
+        h: 'How does English Subtitles help me remember words?',
+        p: 'In English Subtitles, double-clicking any English word shows its meaning, pronunciation and an example, and saves a card with the sentence you found it in. Reviews use spaced repetition (FSRS) to bring each word back right before you would forget it.',
         sentence: 'Most adults struggle with a new language because they only meet it in class.',
         word: 'struggle',
         meaning: 'to have a hard time with something',
@@ -322,10 +322,10 @@ const en: typeof pt = {
     shots: { alt: ['The extension showing the meaning of a word on a page', 'The Writing Coach correcting a message', 'A word review'] },
   },
   versus: {
-    h: 'How is Active Immersion different from an English course or app?',
-    a: 'The difference is where practice happens: courses and lesson apps create a separate time to study, while Active Immersion turns what you already do in your browser into English practice. For context, Brazil sits in the low-proficiency band of the EF English Proficiency Index 2025, with a score of 482.',
+    h: 'How is English Subtitles different from an English course or app?',
+    a: 'The difference is where practice happens: courses and lesson apps create a separate time to study, while English Subtitles turns what you already do in your browser into English practice. For context, Brazil sits in the low-proficiency band of the EF English Proficiency Index 2025, with a score of 482.',
     source: 'Source: EF EPI 2025, Brazil',
-    cols: ['The usual way', 'With Active Immersion'],
+    cols: ['The usual way', 'With English Subtitles'],
     rows: [
       { del: 'Studying at set times, when you can', ins: 'Practicing all day, in what you already do' },
       { del: 'Textbook sentences you will never use', ins: 'Your YouTube, your email, your conversations' },
@@ -335,21 +335,21 @@ const en: typeof pt = {
     ],
   },
   control: {
-    h: 'Can I pause Active Immersion?',
-    p: 'Yes. Active Immersion allows breaks of 5, 10 or 15 minutes (or longer), asks for a few seconds of breathing first and ends the break on its own. Commitment mode locks your level for a few days, and allowing your language on a site is still one click.',
+    h: 'Can I pause English Subtitles?',
+    p: 'Yes. English Subtitles allows breaks of 5, 10 or 15 minutes (or longer), asks for a few seconds of breathing first and ends the break on its own. Commitment mode locks your level for a few days, and allowing your language on a site is still one click.',
     points: ['Allow your language on a site: one click', 'Timed breaks that end on their own', 'Alt+Shift+I pauses on any page'],
     alt: 'The extension’s break screen asking you to breathe first',
   },
   proof: {
-    h: 'Who made Active Immersion?',
-    a: 'Active Immersion was created by João Palma, who is learning English with Active Immersion.',
+    h: 'Who made English Subtitles?',
+    a: 'English Subtitles was created by João Palma, who is learning English with English Subtitles.',
     stars: '5.0 on the Chrome Web Store',
-    who: 'João · creator of Active Immersion',
-    note: 'I built Active Immersion because I’m learning English and wanted to practice in what I already do every day, not only in class. I use it every day, and my English teacher thought it was amazing.',
+    who: 'João · creator of English Subtitles',
+    note: 'I built English Subtitles because I’m learning English and wanted to practice in what I already do every day, not only in class. I use it every day, and my English teacher thought it was amazing.',
   },
   price: {
-    h: 'How much does Active Immersion cost?',
-    p: 'Active Immersion costs US$ 4.99 a month (R$ 19,90 in Brazil) after a 7-day free trial with everything included and no card. The subscription is billed through Stripe and can be cancelled anytime.',
+    h: 'How much does English Subtitles cost?',
+    p: 'English Subtitles costs US$ 4.99 a month (R$ 19,90 in Brazil) after a 7-day free trial with everything included and no card. The subscription is billed through Stripe and can be cancelled anytime.',
     amount: 'US$ 4.99',
     per: '/month',
     daily: 'about 17 cents a day',
@@ -366,8 +366,8 @@ const en: typeof pt = {
     ],
   },
   privacy: {
-    h: 'Is Active Immersion safe for my data?',
-    a: 'Yes. Active Immersion shows no ads, uses no tracking and sells no data; text goes to AI only when it needs to be corrected or translated.',
+    h: 'Is English Subtitles safe for my data?',
+    a: 'Yes. English Subtitles shows no ads, uses no tracking and sells no data; text goes to AI only when it needs to be corrected or translated.',
     points: [
       'No ads, no tracking, no selling data.',
       'Text goes to AI only when it needs correcting or translating.',
@@ -376,16 +376,16 @@ const en: typeof pt = {
     link: 'Read the privacy policy',
   },
   faq: {
-    h: 'Frequently asked questions about Active Immersion',
+    h: 'Frequently asked questions about English Subtitles',
     items: [
-      { q: 'Do I need to know some English to use Active Immersion?', a: 'Active Immersion works best if you already understand some English, from level A2 to C1. You pick your level in the extension, and Writing Coach explanations can come in your native language.' },
-      { q: 'Does Active Immersion work on my phone?', a: 'No. Active Immersion is a desktop browser extension: it works on Chrome, Edge and Brave through the Chrome Web Store, and on Firefox 140 or newer.' },
-      { q: 'What happens after the 7-day free trial?', a: 'After 7 days, Active Immersion asks for a subscription of US$ 4.99 a month (R$ 19,90 in Brazil). Without one, the extension stops working, and your words and progress stay saved in your account.' },
-      { q: 'Do I need a card to try Active Immersion?', a: 'No. The Active Immersion 7-day trial starts when you create your account with your email, with no card.' },
-      { q: 'How many AI corrections does Active Immersion make per day?', a: 'During the trial, Active Immersion makes up to 50 AI corrections and translations a day; on the Pro plan, up to 300 a day.' },
-      { q: 'How do I cancel my Active Immersion subscription?', a: 'In the extension, under Account → Manage subscription, you open the Stripe portal and cancel whenever you want.' },
-      { q: 'What if I need my native language on a site?', a: 'Click the Active Immersion icon and allow your language on that site. The site stays allowed until you change your mind.' },
-      { q: 'Does Active Immersion work if my native language is not Portuguese?', a: 'Yes. Active Immersion works with 18+ native languages and its interface comes in 19 languages.' },
+      { q: 'Do I need to know some English to use English Subtitles?', a: 'English Subtitles works best if you already understand some English, from level A2 to C1. You pick your level in the extension, and Writing Coach explanations can come in your native language.' },
+      { q: 'Does English Subtitles work on my phone?', a: 'No. English Subtitles is a desktop browser extension: it works on Chrome, Edge and Brave through the Chrome Web Store, and on Firefox 140 or newer.' },
+      { q: 'What happens after the 7-day free trial?', a: 'After 7 days, English Subtitles asks for a subscription of US$ 4.99 a month (R$ 19,90 in Brazil). Without one, the extension stops working, and your words and progress stay saved in your account.' },
+      { q: 'Do I need a card to try English Subtitles?', a: 'No. The English Subtitles 7-day trial starts when you create your account with your email, with no card.' },
+      { q: 'How many AI corrections does English Subtitles make per day?', a: 'During the trial, English Subtitles makes up to 50 AI corrections and translations a day; on the Pro plan, up to 300 a day.' },
+      { q: 'How do I cancel my English Subtitles subscription?', a: 'In the extension, under Account → Manage subscription, you open the Stripe portal and cancel whenever you want.' },
+      { q: 'What if I need my native language on a site?', a: 'Click the English Subtitles icon and allow your language on that site. The site stays allowed until you change your mind.' },
+      { q: 'Does English Subtitles work if my native language is not Portuguese?', a: 'Yes. English Subtitles works with 18+ native languages and its interface comes in 19 languages.' },
     ],
   },
   final: {
@@ -393,9 +393,9 @@ const en: typeof pt = {
     ins: 'Today my browser starts for me.',
     p: '7 days free · no card · cancel anytime',
   },
-  footer: { privacy: 'Privacy', contact: 'Contact', rights: 'Active Immersion' },
+  footer: { privacy: 'Privacy', contact: 'Contact', rights: 'English Subtitles' },
   byline: {
-    by: 'By João Palma, creator of Active Immersion',
+    by: 'By João Palma, creator of English Subtitles',
     updated: 'Updated September 27, 2026 · extension version 2.0.12',
   },
   mobileBar: 'Works on your computer',

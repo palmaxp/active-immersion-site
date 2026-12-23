@@ -14,9 +14,9 @@ const faq: [string, string][] = NEW_VERSION_LIVE ? c.faq : [c.faq[0], [c.soonQ, 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'WebSite', '@id': `${SITE}#website`, url: SITE, name: 'Pescou', alternateName: 'Active Immersion' },
+    { '@type': 'WebSite', '@id': `${SITE}#website`, url: SITE, name: 'English Subtitles' },
     {
-      '@type': 'SoftwareApplication', '@id': `${SITE}#app`, name: 'Pescou', alternateName: 'Active Immersion', url,
+      '@type': 'SoftwareApplication', '@id': `${SITE}#app`, name: 'English Subtitles', url,
       description: c.description, image: og, applicationCategory: 'EducationalApplication', applicationSubCategory: 'Browser extension',
       operatingSystem: 'Google Chrome, Microsoft Edge, Brave, Mozilla Firefox 140+', installUrl: stores[0], downloadUrl: stores, sameAs: stores,
       ...(NEW_VERSION_LIVE ? { offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } } : {}),
@@ -40,13 +40,13 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
     <link rel="alternate" hreflang="x-default" href={`${SITE}en/`} />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Pescou" />
+    <meta property="og:site_name" content="English Subtitles" />
     <meta property="og:title" content={c.title} />
     <meta property="og:description" content={c.description} />
     <meta property="og:url" content={url} />
     <meta property="og:image" content={og} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#fff9ef" />
+    <meta name="theme-color" content="#fff8f6" />
     <link rel="icon" type="image/png" href={`${base}pescou-32.png`} />
     <link rel="apple-touch-icon" href={`${base}pescou-128.png`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -56,7 +56,7 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
   </head>
   <body>
     <header class="wrap bar">
-      <a class="brand" href={`${base}${pathOf(lang)}`}><img src={`${base}pescou-128.png`} width="36" height="36" alt="" />Pescou</a>
+      <a class="brand" href={`${base}${pathOf(lang)}`}><img src={`${base}pescou-128.png`} width="36" height="36" alt="" />English Subtitles</a>
       <nav>
         <a class="quiet" href={blog}>{c.blog}</a>
         <select aria-label="Language" id="lang">
@@ -71,7 +71,7 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
       <section class="wrap hero">
         <div>
           <p class="pill"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z" fill="#e5484d" /></svg>{c.works}</p>
-          <h1>{c.h1a}<br /><span>{c.h1b}</span></h1>
+          <h1>{c.h1a.split('YouTube')[0]}<em>YouTube</em>{c.h1a.split('YouTube')[1]}<br /><span>{c.h1b}</span></h1>
           <p class="lead">{c.lead}</p>
           <div class="ctas">
             <a class="btn install" href={STORE.chrome} data-firefox={c.firefox} data-ff={STORE.firefox}>{c.chrome}</a>
@@ -118,7 +118,7 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
     </main>
 
     <footer class="wrap">
-      <span>Pescou · {c.wasCalled}</span>
+      <span>Not affiliated with YouTube or Google.</span>
       <a href={`${base}privacy/`}>{c.privacy}</a>
       <a href={blog}>{c.blog}</a>
     </footer>
@@ -134,10 +134,15 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
       const read = () => { try { return localStorage.getItem('pescou-lang'); } catch { return null; } };
       const write = (l: string) => { try { localStorage.setItem('pescou-lang', l); } catch { /* private mode */ } };
       const saved = read();
-      const wanted = options.find((o) => codeOf(o) === (saved ?? navigator.language.slice(0, 2)));
-      if (wanted && codeOf(wanted) !== here) {
+      // The browser's first language that we have; anyone else reads English.
+      const tags = navigator.languages?.length ? navigator.languages : [navigator.language];
+      const known = options.map(codeOf);
+      const guess = tags.map((t) => t.slice(0, 2).toLowerCase()).find((t) => known.includes(t)) ?? 'en';
+      const wanted = options.find((o) => codeOf(o) === (saved ?? guess));
+      const bot = /bot|crawl|spider|slurp|lighthouse|gpt|claude|perplexity/i.test(navigator.userAgent);
+      if (wanted && codeOf(wanted) !== here && !bot) {
         // Only the root redirects: a link to /en/ or /es/ keeps the language it names.
-        if (saved && here === 'pt') location.replace(wanted.value);
+        if (here === 'pt') location.replace(wanted.value + location.search + location.hash);
         else if (!saved) {
           const offer = $<HTMLAnchorElement>('.other a');
           offer.href = wanted.value;
@@ -183,7 +188,7 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
 </html>
 
 <style is:global>
-  :root { --bg: #fff9ef; --card: #fff; --ink: #171b2e; --muted: #5a5f73; --line: #eee3cf; --yellow: #ffc53d; --soft: #fff0c7; }
+  :root { --bg: #fff8f6; --card: #fff; --ink: #171b2e; --muted: #5a5f73; --line: #efdcd8; --accent: #d92b2b; --soft: #ffe4e1; }
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
   html { scroll-behavior: smooth; }
@@ -197,7 +202,8 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
   .quiet { font-weight: 700; text-decoration: none; }
   select { font: inherit; font-size: 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); padding: 8px; color: var(--ink); }
   h1 { font-size: clamp(2.1rem, 3.9vw, 3rem); line-height: 1.06; font-weight: 900; letter-spacing: -.02em; margin: 14px 0 18px; }
-  h1 span { display: inline; background: linear-gradient(transparent 68%, #ffd978 68% 94%, transparent 94%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  h1 span { display: inline; background: linear-gradient(transparent 68%, #ffd0cb 68% 94%, transparent 94%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  h1 em { font-style: normal; color: #d70000; }
   h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.15; font-weight: 900; margin: 0 0 28px; }
   h3 { margin: 0 0 6px; font-size: 1.15rem; font-weight: 800; }
   p { margin: 0; }
@@ -208,25 +214,25 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
   .pill { display: inline-flex; gap: 8px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 5px 14px; font-weight: 800; font-size: 14px; }
   .lead { font-size: 1.2rem; color: var(--muted); max-width: 34rem; }
   .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 12px; }
-  .btn { display: inline-flex; justify-content: center; align-items: center; text-align: center; min-height: 56px; padding: 8px 28px; border: 0; border-radius: 16px; background: var(--yellow); color: var(--ink); font: 900 1.1rem/1.3 Nunito, system-ui, sans-serif; text-decoration: none; cursor: pointer; box-shadow: 0 4px 0 #d99f12; }
-  .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #d99f12; }
+  .btn { display: inline-flex; justify-content: center; align-items: center; text-align: center; min-height: 56px; padding: 8px 28px; border: 0; border-radius: 16px; background: var(--accent); color: #fff; font: 900 1.1rem/1.3 Nunito, system-ui, sans-serif; text-decoration: none; cursor: pointer; box-shadow: 0 4px 0 #9d1c1c; }
+  .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #9d1c1c; }
   .btn.mobile { display: none; }
   .small { color: var(--muted); font-size: 15px; font-weight: 700; max-width: 34rem; }
   .player { background: #15161c; color: #fff; border-radius: 24px; padding: 20px 18px 16px; min-height: 390px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 8px; text-align: center; box-shadow: 0 20px 50px rgba(23,27,46,.22); }
-  .try { margin-bottom: auto; background: var(--yellow); color: var(--ink); border-radius: 99px; padding: 5px 14px; font-weight: 800; font-size: 14px; }
+  .try { margin-bottom: auto; background: var(--accent); color: #fff; border-radius: 99px; padding: 5px 14px; font-weight: 800; font-size: 14px; }
   .card { background: #fff; color: var(--ink); border-radius: 16px; padding: 14px 18px; display: grid; gap: 4px; min-width: 220px; }
   .word { font-size: 1.4rem; }
-  .save { font: 800 15px Nunito, system-ui, sans-serif; border: 0; border-radius: 99px; background: var(--yellow); color: var(--ink); padding: 9px 16px; margin-top: 6px; cursor: pointer; }
+  .save { font: 800 15px Nunito, system-ui, sans-serif; border: 0; border-radius: 99px; background: var(--accent); color: #fff; padding: 9px 16px; margin-top: 6px; cursor: pointer; }
   .en { font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
   .en button { font: inherit; color: inherit; background: none; border: 0; border-radius: 6px; padding: 2px 3px; cursor: pointer; }
   .en button:disabled { cursor: default; }
   .en button:not(:disabled) { text-decoration: underline dotted rgba(255,255,255,.5); text-underline-offset: 6px; }
   .en button:not(:disabled):hover, .en button.on { background: #2563eb; }
-  .tr { color: #ffe08a; filter: blur(5px); transition: filter .15s; cursor: help; }
+  .tr { color: #fff3d6; filter: blur(5px); transition: filter .15s; cursor: help; }
   .tr:hover, .tr:focus { filter: none; }
   .progress { width: 100%; height: 4px; background: #3a3c47; border-radius: 4px; margin-top: 8px; }
   .progress i { display: block; width: 38%; height: 100%; background: #e5484d; border-radius: 4px; }
-  .count { min-height: 1.6em; font-weight: 800; color: var(--yellow); }
+  .count { min-height: 1.6em; font-weight: 800; color: #b42318; }
   .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .steps li, .why article { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
   .steps span { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 99px; background: var(--soft); font-weight: 900; margin-bottom: 12px; }
@@ -246,6 +252,8 @@ const meaning = (w: string) => c.demoWords[w.toLowerCase()] ?? '';
   @media (max-width: 600px) {
     .steps, .why { grid-template-columns: 1fr; }
     .quiet { display: none; }
+    .brand { font-size: 16px; white-space: nowrap; gap: 8px; }
+    .brand img { width: 30px; height: 30px; }
     section { padding: 36px 0; }
     .player { min-height: 340px; }
     .btn { width: 100%; }

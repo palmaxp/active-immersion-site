@@ -82,13 +82,13 @@ export const pt: PostCopy = {
       id: 'pagina-inicial',
       h2: 'Como tirar os vídeos dublados da página inicial do YouTube?',
       body: [
-        'Pelas configurações do YouTube, não dá. É aqui que entra o <strong>Active Immersion</strong>, uma extensão para Chrome e Firefox feita para aprender inglês com a internet que você já usa.',
-        'Com a imersão ligada, o Active Immersion tira da lista os vídeos com o selo de dublagem automática: na página inicial, no <b class="ui">A seguir</b>, na busca e na prateleira de Shorts. Sobram os vídeos com a voz original.',
+        'Pelas configurações do YouTube, não dá. É aqui que entra o <strong>English Subtitles</strong>, uma extensão para Chrome e Firefox feita para aprender inglês com a internet que você já usa.',
+        'Com a imersão ligada, o English Subtitles tira da lista os vídeos com o selo de dublagem automática: na página inicial, no <b class="ui">A seguir</b>, na busca e na prateleira de Shorts. Sobram os vídeos com a voz original.',
       ],
       figure: 'feed',
       after: [
         'A extensão cuida também do resto da tela: títulos, resultados e posts em português ficam borrados, traduzidos para o inglês ou somem, conforme o nível escolhido (Parcial ou Total). E as mensagens que você escreve em inglês no ChatGPT, no Gmail ou no WhatsApp Web ganham correção com explicação.',
-        'O que ela não faz: o Active Immersion funciona no navegador do computador (Chrome, Edge, Brave e Firefox 140 ou mais novo), não no app do celular nem da TV, e não troca o áudio de um vídeo que você abre direto por um link. Para esses casos, use os passos acima.',
+        'O que ela não faz: o English Subtitles funciona no navegador do computador (Chrome, Edge, Brave e Firefox 140 ou mais novo), não no app do celular nem da TV, e não troca o áudio de um vídeo que você abre direto por um link. Para esses casos, use os passos acima.',
       ],
       cta: true,
     },
@@ -107,8 +107,8 @@ export const pt: PostCopy = {
       a: 'Quando foi lançada, em dezembro de 2024, cobria inglês, espanhol, francês, alemão, hindi, indonésio, italiano, japonês e português, e a lista cresceu depois. A lista atual fica na ajuda do YouTube sobre dublagem automática.',
     },
     {
-      q: 'O Active Immersion é grátis?',
-      a: 'O Active Immersion tem 7 dias grátis com tudo liberado e sem cartão. Depois, custa R$ 19,90 por mês no Brasil (US$ 4.99 nos outros países) e pode ser cancelado quando você quiser.',
+      q: 'O English Subtitles é grátis?',
+      a: 'O English Subtitles novo é grátis no lançamento e está a caminho das lojas; a versão que está lá hoje é paga depois de 7 dias grátis.',
     },
   ],
   sources: [
@@ -143,7 +143,7 @@ export const pt: PostCopy = {
       caption: 'Com o inglês nos idiomas preferidos, vídeos gravados em inglês tocam com o áudio original.',
     },
     feed: {
-      label: 'youtube.com, com o Active Immersion',
+      label: 'youtube.com, com o English Subtitles',
       removed: 'dublado · removido',
       rows: [
         { title: '10 hábitos simples que vão mudar a sua rotina', dubbed: true },
