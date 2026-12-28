@@ -38,7 +38,7 @@ type Ui = {
   privacy: string;
   contact: string;
   quick: { text: string; link: string };
-  cta: { title: string; p: string; button: string; small: string; firefoxQ: string; firefox: string; checks: string[] };
+  cta: { title: string; p: string; button: string; firefoxQ: string; firefox: string; checks: string[] };
 };
 
 export const UI: Record<BlogLang, Ui> = {
@@ -69,7 +69,6 @@ export const UI: Record<BlogLang, Ui> = {
       title: 'Experimente o English Subtitles',
       p: 'Legendas em inglês e no seu idioma no YouTube. Clique numa palavra para salvar.',
       button: 'Adicionar ao Chrome',
-      small: 'A caminho das lojas',
       firefoxQ: 'Usa Firefox?',
       firefox: 'Adicionar ao Firefox',
       checks: ['Sem cartão no lançamento', 'Sem conta para começar'],
@@ -102,7 +101,6 @@ export const UI: Record<BlogLang, Ui> = {
       title: 'Try English Subtitles',
       p: 'Subtitles in English and in your language on YouTube. Click a word to save it.',
       button: 'Add to Chrome',
-      small: 'On its way to the stores',
       firefoxQ: 'On Firefox?',
       firefox: 'Add to Firefox',
       checks: ['No card at launch', 'No account to start'],
@@ -135,7 +133,6 @@ export const UI: Record<BlogLang, Ui> = {
       title: 'Prueba English Subtitles',
       p: 'Subtítulos en inglés y en tu idioma en YouTube. Haz clic en una palabra para guardarla.',
       button: 'Añadir a Chrome',
-      small: 'Camino a las tiendas',
       firefoxQ: '¿Usas Firefox?',
       firefox: 'Añadir a Firefox',
       checks: ['Sin tarjeta en el lanzamiento', 'Sin cuenta para empezar'],
@@ -168,7 +165,6 @@ export const UI: Record<BlogLang, Ui> = {
       title: 'Essayez English Subtitles',
       p: 'Sous-titres en anglais et dans votre langue sur YouTube. Cliquez sur un mot pour le garder.',
       button: 'Ajouter à Chrome',
-      small: 'Bientôt disponible',
       firefoxQ: 'Sur Firefox ?',
       firefox: 'Ajouter à Firefox',
       checks: ['Sans carte au lancement', 'Sans compte pour commencer'],
@@ -201,7 +197,6 @@ export const UI: Record<BlogLang, Ui> = {
       title: 'English Subtitles ausprobieren',
       p: 'Untertitel auf Englisch und in deiner Sprache auf YouTube. Klick auf ein Wort, um es zu speichern.',
       button: 'Zu Chrome hinzufügen',
-      small: 'Bald verfügbar',
       firefoxQ: 'Du nutzt Firefox?',
       firefox: 'Zu Firefox hinzufügen',
       checks: ['Zum Start ohne Karte', 'Ohne Konto loslegen'],
@@ -234,7 +229,6 @@ export const UI: Record<BlogLang, Ui> = {
       title: 'Prova English Subtitles',
       p: 'Sottotitoli in inglese e nella tua lingua su YouTube. Clicca su una parola per salvarla.',
       button: 'Aggiungi a Chrome',
-      small: 'In arrivo negli store',
       firefoxQ: 'Usi Firefox?',
       firefox: 'Aggiungi a Firefox',
       checks: ['Nessuna carta al lancio', 'Nessun account per iniziare'],
@@ -267,7 +261,6 @@ export const UI: Record<BlogLang, Ui> = {
       title: 'Wypróbuj English Subtitles',
       p: 'Napisy po angielsku i w twoim języku na YouTube. Kliknij słowo, aby je zapisać.',
       button: 'Dodaj do Chrome',
-      small: 'Wkrótce w sklepach',
       firefoxQ: 'Używasz Firefoksa?',
       firefox: 'Dodaj do Firefoksa',
       checks: ['Bez karty na start', 'Bez konta na początek'],

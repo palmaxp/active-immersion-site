@@ -109,7 +109,7 @@ export const it: PostCopy = {
     },
     {
       q: 'English Subtitles è gratuito?',
-      a: 'La nuova versione di English Subtitles è gratis al lancio ed è in arrivo; quella attuale diventa a pagamento dopo 7 giorni.',
+      a: 'Sì. English Subtitles è gratis in questa fase di lancio.',
     },
   ],
   sources: [

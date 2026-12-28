@@ -2,7 +2,7 @@
 export const LANGS = ['pt', 'en', 'es', 'ru'] as const;
 export type Lang = (typeof LANGS)[number];
 /** Flip to true once the new version is approved in both stores. */
-export const NEW_VERSION_LIVE: boolean = false;
+export const NEW_VERSION_LIVE: boolean = true;
 
 export const HTML_LANG: Record<Lang, string> = { pt: 'pt-BR', en: 'en', es: 'es', ru: 'ru' };
 export const NAMES: Record<Lang, string> = { pt: 'Português', en: 'English', es: 'Español', ru: 'Русский' };

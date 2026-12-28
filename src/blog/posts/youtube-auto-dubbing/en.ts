@@ -109,7 +109,7 @@ export const en: PostCopy = {
     },
     {
       q: 'Is English Subtitles free?',
-      a: 'The new English Subtitles is free at launch and on its way to the stores; the version there today is paid after a 7-day free trial.',
+      a: 'Yes. English Subtitles is free during the launch phase.',
     },
   ],
   sources: [

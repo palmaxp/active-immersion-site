@@ -149,7 +149,7 @@ const jsonLd = {
               <div class="merge-body">
                 <p>{ui.cta.p}</p>
                 <ul>{ui.cta.checks.map((k) => <li><Fragment set:html={svg('check', 'i sm')} />{k}</li>)}</ul>
-                <a class="btn btn-lg" href={STORE.chrome}>{ui.cta.button}<small>{ui.cta.small}</small><Fragment set:html={svg('arrow')} /></a>
+                <a class="btn btn-lg" href={STORE.chrome}>{ui.cta.button}<Fragment set:html={svg('arrow')} /></a>
                 <p class="ff">{ui.cta.firefoxQ} <a href={STORE.firefox}>{ui.cta.firefox}</a></p>
               </div>
             </aside>
